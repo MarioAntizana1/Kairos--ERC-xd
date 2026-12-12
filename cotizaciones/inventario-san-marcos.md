@@ -17,7 +17,7 @@ El saldo incluye artículos pendientes de identificar. Si también se aceptan la
 
 **Fuentes y criterio**
 
-- **F-01:** `Resultados.csv`, inventario local de San Marcos, I3TIC, facilitado por el equipo. 84 registros sin cabecera, IDs 6–89. Se interpretan como ID, descripción, categoría, dependencia y cantidad. Los IDs que siguen son la primera columna, no el número de fila. No consta fecha de recuento, estado, disponibilidad para préstamo ni unidad de medida de todos los consumibles.
+- **F-01:** `Resultados.csv`, inventario local de San Marcos, I3TIC, facilitado por el equipo. 84 registros sin cabecera, IDs 6–89. Se interpretan como ID, descripción, categoría, dependencia y cantidad. Los IDs que siguen son la primera columna, no el número de fila. No consta fecha de recuento, estado, disponibilidad para préstamo ni unidad de medida de todos los consumibles. Lista completa en [inventario-i3tic.md](inventario-i3tic.md).
 - **F-02:** [BOM consolidado](bom-consolidado.csv) y [alcance, precios y exclusiones](bom-consolidado.md), versión del repositorio `a6aedb3`. Se comparan sus 40 partidas, no todos los componentes de los vehículos completos. El kit de dron no aparece desglosado en F-01.
 - **Criterio:** descontar en el escenario base solo coincidencias de modelo y cantidad, sujetas a disponibilidad y aceptación técnica. No contar un componente dos veces. «Sin identificar» significa que el CSV no acredita la pieza, no que falte físicamente en la universidad. Verificación física y asignación: **pendientes**.
 

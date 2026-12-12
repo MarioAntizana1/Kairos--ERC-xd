@@ -11,7 +11,8 @@ consolidada** de compra. La fuente de verdad sigue siendo el BOM de cada uno.
 
 | Archivo | Qué contiene |
 |---|---|
-| [Inventario de San Marcos](inventario-san-marcos.md) | Contraste con I3TIC, cantidades por asignar, compatibilidad pendiente y ahorro potencial por proyecto |
+| [Inventario de San Marcos](inventario-i3tic.md) | Los 84 registros de I3TIC en Markdown, agrupados por electrónica, mecánica y herramientas, con cantidades y notas de verificación |
+| [Contraste con la lista de compra](inventario-san-marcos.md) | Cruce de I3TIC con las 40 partidas de compra, cantidades por asignar, compatibilidad pendiente y ahorro potencial por proyecto |
 | [`bom-consolidado.md`](bom-consolidado.md) | Documento principal: resumen por proveedor, totales por proyecto, detalle con columnas MR / DR / RP, cambios acumulados, respuestas técnicas y supuestos |
 | [`bom-consolidado.csv`](bom-consolidado.csv) | Las mismas 40 líneas en formato tabular (`cant_mr`, `cant_dr`, `cant_rp`) |
 | [`solicitud-plantilla.md`](solicitud-plantilla.md) | Asunto, correo, versión de WhatsApp, tabla de líneas para pegar y seguimiento de respuestas |
