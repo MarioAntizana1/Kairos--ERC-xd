@@ -54,6 +54,6 @@ el alcance, las exclusiones y la copia de BOM que no se suma están en
 
 ## Cómo colaborar
 
-Consulta [las reglas comunes](AGENTS.md) y el `AGENTS.md` del subproyecto en el que trabajes. La guía compartida de la competición está en [`docs/`](docs/README.md). Cada subproyecto mantiene su propio diseño, lista de materiales y registro de evidencias.
+Para el alcance general del ERC —rover completo, dron, ciencia y gestión— consulta [AGENTS.general.md](AGENTS.general.md). Después revisa [las reglas del repo](AGENTS.md) y el `AGENTS.md` del subproyecto en el que trabajes. La guía compartida de la competición está en [`docs/`](docs/README.md). Cada subproyecto mantiene su propio diseño, lista de materiales y registro de evidencias.
 
 Los [procedimientos compartidos](.dsh/README.md) y sus [fuentes](.dsh/SOURCES.md) orientan la documentación y la investigación. Los comandos de validación se reservan para la fase de ejecución (sección 7 de `AGENTS.md`).

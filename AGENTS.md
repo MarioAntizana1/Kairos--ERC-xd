@@ -3,11 +3,14 @@
 > **Workspace:** `D:\ERC-UNMSM-Rover` — checkout de
 > [`MarioAntizana1/Kairos--ERC-xd`](https://github.com/MarioAntizana1/Kairos--ERC-xd),
 > rama `main`, commit `3a44e15` (`feat(mini-rover): import autonomous navigation demo`).
-> **Ámbito:** los tres subproyectos del ERC (Mini-rover, Drone, Rover-principal) y
+> **Ámbito:** los tres subproyectos iniciales del ERC (Mini-rover, Drone, Rover-principal) y
 > la capa central de skills.
+> **Guía general del proyecto ERC:** [`AGENTS.general.md`](AGENTS.general.md). Este archivo
+> gobierna los tres subproyectos del repo; la guía general cubre el rover completo, el dron,
+> la ciencia y la gestión.
 > **Fase actual:** planificación e investigación. **No se ejecuta nada.**
 > **Idioma:** documentación en español; código, identificadores, topics y logs en inglés.
-> **Última actualización:** 2026-11-23
+> **Última actualización:** 2026-12-12
 
 ---
 
