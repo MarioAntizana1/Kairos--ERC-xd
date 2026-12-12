@@ -1,65 +1,29 @@
-# Kairos — ERC
+# Kairos · European Rover Challenge 2027
 
-Repositorio del equipo **Kairos** para el European Rover Challenge.
+El equipo **Kairos** prepara su candidatura presencial al European Rover Challenge 2027. Este repositorio reúne la guía de postulación, el diseño de los sistemas de navegación y percepción, y las cotizaciones en Perú.
 
-## Secciones
+## [Guía de postulación](docs/README.md)
 
-- [`mini-rover/`](mini-rover/) — producto mínimo verificable de navegación
-  autónoma sobre Raspberry Pi 4 8 GB + Argon ONE, ROS 2 Jazzy, Nav2, LiDAR 2D
-  y Gazebo Harmonic.
-- [`drone/`](drone/) — payload de visión estéreo + ToF de piso para el dron:
-  Raspberry Pi 5, 2 × Camera Module 3, TFmini Plus 12 m, calibración,
-  profundidad, nube de puntos y cotización en Perú.
-- [`rover-principal/`](rover-principal/) — visión del rover grande: investigación
-  de sensores en Perú (Elgato Facecam 4K, TFmini Plus/S, LIDAR-Lite v3HP),
-  arquitectura de percepción, requisitos, BOM y evidencia.
+> **Estado al 2026-12-12:** la [zona oficial de competidores](https://roverchallenge.eu/competitor-zone/) todavía mostraba la edición 2026. La guía usa esas bases como referencia. Las fechas, los requisitos y las puntuaciones de 2027 están pendientes de confirmación.
 
-La documentación del drone se puede validar con:
-
-```bash
-cd drone
-make check
-```
-
-La sección `rover-principal` es documental por ahora; hereda la metodología del
-mini demo de navegación y aún no tiene pruebas de runtime.
-
-## Mini Rover
-
-El subproyecto de **navegación autónoma** está en
-[`mini-rover/`](mini-rover/). Incluye la documentación SDLC, el workspace ROS 2
-(`rover_description`, `rover_bringup`, `rover_mission`), los scripts de
-validación y la evidencia local.
-
-- Guía de inicio: [`mini-rover/README.md`](mini-rover/README.md).
-- Documentación: [`mini-rover/docs/`](mini-rover/docs/).
-- Estado: documentación y simulación en borrador; runtime ROS 2/Nav2 pendiente
-  de validación en Ubuntu 24.04.
-- Hardware base: Raspberry Pi 4 Model B 8 GB + Argon ONE, LiDAR 2D, ROS 2
-  Jazzy, Nav2 y Gazebo Harmonic.
-
-```bash
-cd mini-rover
-make check
-```
-
-## Cómo trabajar en el repositorio
-
-El repositorio se organiza en tres carpetas de trabajo independientes:
-
-| Carpeta | Proyecto |
+| Si necesitas… | Consulta |
 |---|---|
-| [`mini-rover/`](mini-rover/) | **Mini-rover** — navegación autónoma |
-| [`drone/`](drone/) | **Drone** — payload de visión estéreo + ToF de piso |
-| [`rover-principal/`](rover-principal/) | **Rover-principal** — visión del rover grande |
+| Comprobar quién puede participar y qué documentos reunir | [Registro, calendario y viaje](docs/01-registro.md) |
+| Preparar el informe preliminar, la declaración de radio y el vídeo | [Clasificación y rúbrica de 250 puntos](docs/02-clasificacion.md) |
+| Revisar dimensiones, masa, seguridad y autonomía del rover y del dron | [Matriz de 71 requisitos técnicos](docs/03-requisitos.md) |
+| Entender las tareas, los tiempos y la puntuación en campo | [Final presencial](docs/04-final.md) |
+| Asignar responsables, presupuestar y seguir las entregas | [Plan de trabajo y plantillas](docs/05-plan.md) |
+| Verificar un dato o actualizar la guía al publicarse las bases | [Reglamento, anexos y fuentes oficiales](docs/06-fuentes.md) |
 
-Las reglas comunes para personas y agentes están en [`AGENTS.md`](AGENTS.md), y
-las reglas propias de cada subproyecto, en su propio `AGENTS.md`. Las skills
-compartidas viven en [`.dsh/skills/`](.dsh/skills/) (ver
-[`.dsh/README.md`](.dsh/README.md) y [`.dsh/SOURCES.md`](.dsh/SOURCES.md)).
+## Subproyectos
 
-El BOM de los tres subproyectos, consolidado por proveedor con cantidades totales
-y precios para pedir cotizaciones, está en [`cotizaciones/`](cotizaciones/).
+Estamos en fase de **planificación e investigación**. Las pruebas de integración y las calibraciones están pendientes.
+
+| Proyecto | Alcance | Estado |
+|---|---|---|
+| [Mini-rover](mini-rover/README.md) | Navegación autónoma con Raspberry Pi 4 de 8 GB, Argon ONE, LiDAR 2D, ROS 2 Jazzy, Nav2 y Gazebo Harmonic. | [Documentación](mini-rover/docs/) y simulación en borrador. Validación en Ubuntu 24.04 pendiente. |
+| [Dron](drone/README.md) | Visión estéreo y medición de distancia al suelo con Raspberry Pi 5, dos Camera Module 3 y TFmini Plus. | Diseño de calibración, profundidad y nube de puntos. Cotización disponible. |
+| [Rover principal](rover-principal/README.md) | Percepción del vehículo de competición: cámaras, sensores de distancia y arquitectura de visión. | Investigación de sensores y requisitos documentados. |
 
 ## Cotización general
 
@@ -77,9 +41,15 @@ Los precios son de catálogo web consultado el 2026-11-21 y **no autorizan compr
 el alcance, las exclusiones y la copia de BOM que no se suma están en
 [`cotizaciones/README.md`](cotizaciones/README.md).
 
-## Enlaces rápidos
+## Diseño del rover principal
 
 - [Investigación de sensores del rover en Perú](rover-principal/docs/01-investigacion/sensores-peru-2026-11-21.md)
 - [Visión del rover grande](rover-principal/docs/01-investigacion/vision-rover-grande.md)
 - [BOM de visión](rover-principal/docs/04-diseno/bom-vision.md)
 - [Registro de decisiones](rover-principal/docs/00-gobierno/registro-decisiones.md)
+
+## Cómo colaborar
+
+Consulta [las reglas comunes](AGENTS.md) y el `AGENTS.md` del subproyecto en el que trabajes. La guía compartida de la competición está en [`docs/`](docs/README.md). Cada subproyecto mantiene su propio diseño, lista de materiales y registro de evidencias.
+
+Los [procedimientos compartidos](.dsh/README.md) y sus [fuentes](.dsh/SOURCES.md) orientan la documentación y la investigación. Los comandos de validación se reservan para la fase de ejecución (sección 7 de `AGENTS.md`).
