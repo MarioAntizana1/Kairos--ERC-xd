@@ -27,6 +27,8 @@ Estamos en fase de **planificación e investigación**. Las pruebas de integraci
 
 ## Cotización general
 
+Antes de solicitar precios, consulta el [inventario de San Marcos frente a las 40 partidas de compra](cotizaciones/inventario-san-marcos.md). Incluye cantidades por proyecto, posibles reutilizaciones y el saldo estimado.
+
 La **cotización general** reúne el BOM de los tres subproyectos agrupado por
 proveedor, con cantidades totales, precios, stock al 2026-11-21 y enlaces, lista
 para enviar la solicitud a cada empresa:
