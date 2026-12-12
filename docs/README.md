@@ -21,6 +21,8 @@ Esta carpeta sirve para preparar una candidatura universitaria presencial (*on-s
 4. [Final: tareas, puntuación y operación](04-final.md) — preparación de campo, plazos y prioridades.
 5. [Plan de trabajo y plantillas editables](05-plan.md) — responsables, presupuesto, pruebas, riesgos y correo al organizador.
 6. [Fuentes, contradicciones y actualización a 2027](06-fuentes.md) — enlaces directos al reglamento, anexos, plantillas y resultados.
+7. [Organización, roles y gestión](07-organizacion.md) — áreas que faltan, responsables, costes, hitos, trámites y riesgos.
+8. [Organigrama por áreas](08-organigrama.md) — vista funcional: mecánica, electrónica, sistemas, telecomunicaciones, gestión y transversales.
 
 ## La cifra que orienta la preparación
 

@@ -2,6 +2,8 @@
 
 [Índice](README.md) · Recomendaciones para organizar la postulación. Los plazos relativos y metas de esta página son internos. Completar los formularios oficiales de 2027 cuando se publiquen.
 
+La estructura de roles, el flujo de costes y el calendario de puertas están en [Organización, roles y gestión del proyecto](07-organizacion.md).
+
 ## 1. Próximas cuatro semanas
 
 | Semana | Resultado esperado | Responsable sugerido |

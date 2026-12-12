@@ -14,6 +14,8 @@ El equipo **Kairos** prepara su candidatura presencial al European Rover Challen
 | Entender las tareas, los tiempos y la puntuación en campo | [Final presencial](docs/04-final.md) |
 | Asignar responsables, presupuestar y seguir las entregas | [Plan de trabajo y plantillas](docs/05-plan.md) |
 | Verificar un dato o actualizar la guía al publicarse las bases | [Reglamento, anexos y fuentes oficiales](docs/06-fuentes.md) |
+| Definir áreas, roles, costes, hitos y trámites | [Organización, roles y gestión](docs/07-organizacion.md) |
+| Ver la estructura funcional del equipo | [Organigrama por áreas](docs/08-organigrama.md) |
 
 ## Subproyectos
 
