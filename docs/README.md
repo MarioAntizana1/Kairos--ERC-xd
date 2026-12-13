@@ -23,6 +23,7 @@ Esta carpeta sirve para preparar una candidatura universitaria presencial (*on-s
 6. [Fuentes, contradicciones y actualización a 2027](06-fuentes.md) — enlaces directos al reglamento, anexos, plantillas y resultados.
 7. [Organización, roles y gestión](07-organizacion.md) — áreas que faltan, responsables, costes, hitos, trámites y riesgos.
 8. [Organigrama por áreas](08-organigrama.md) — vista funcional: mecánica, electrónica, sistemas, telecomunicaciones, gestión y transversales.
+9. [Planificación Kairos 2027](09-plan-kairos-2027/README.md) — calendario por sprints, tareas por persona, Scrum, materiales y convocatoria.
 
 ## La cifra que orienta la preparación
 

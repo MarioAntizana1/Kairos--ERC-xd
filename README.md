@@ -16,6 +16,7 @@ El equipo **Kairos** prepara su candidatura presencial al European Rover Challen
 | Verificar un dato o actualizar la guía al publicarse las bases | [Reglamento, anexos y fuentes oficiales](docs/06-fuentes.md) |
 | Definir áreas, roles, costes, hitos y trámites | [Organización, roles y gestión](docs/07-organizacion.md) |
 | Ver la estructura funcional del equipo | [Organigrama por áreas](docs/08-organigrama.md) |
+| Organizar sprints, responsables y convocatoria | [Planificación Kairos 2027](docs/09-plan-kairos-2027/README.md) |
 
 ## Subproyectos
 
