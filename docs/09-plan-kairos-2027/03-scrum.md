@@ -16,7 +16,7 @@ El Excel registra 20 personas: Dirección 1, STEAM 8, Mecánica 5, Electrónica 
 
 > Supuesto: comprometer como máximo 70 % de horas confirmadas y redondear hacia abajo por frente. ¿Se mantienen durante vacaciones y exámenes? Restar ausencias antes de calcular. Tope conjunto de 259 h por sprint completo; para 5 h semanales, máximo 7 h quincenales. Reservar el resto para coordinación, imprevistos y correcciones. S00 solo dura una semana.
 
-**Omar** prioriza como Product Owner; **Valeria** facilita como Scrum Master. Un único listado ordenado de entregas: primero requisitos excluyentes y piezas que bloquean integración; después puntos de informe y vídeo; al final mejoras opcionales. Suplencias por área: mecánica Mariel/Jhon, energía Erik/Mario Vilca, software Thomy/Mario Antizana, radio Mariano/Rodrigo, ciencia Gabriel/Leonardo, gestión documental Ivan/Valeria, comunicación Sumy/Laura y finanzas Alejandro/Omar. Operación aérea y seguridad especializada requieren personal competente confirmado; una suplencia administrativa no habilita a operar.
+**Omar** prioriza como Product Owner; **Valeria** facilita como Scrum Master. Primero requisitos excluyentes y piezas que bloquean integración; después informe y vídeo; al final mejoras opcionales. Titular/suplente para coordinación: mecánica Mariel/Jhon, brazo Alvaro/Dario, energía Erik/Karla, firmware Mario Antizana/Erik, registros Thomy/Mario Vilca, estación Laura/Thomy, expediente RF y aéreo Mariano/Sumy, ciencia Leonardo/Gabriel, documentación Ivan/Valeria, comunicación Sumy/Rodrigo y finanzas Alejandro/Omar. Confirmar responsables técnicos y suplentes de las [cuatro especialidades](05-convocatoria.md) en S00. La coordinación documental no habilita a operar ni a validar diseños especializados.
 
 ## Ritmo sugerido · hora de Lima
 
@@ -31,7 +31,7 @@ El Excel registra 20 personas: Dirección 1, STEAM 8, Mecánica 5, Electrónica 
 |---|---|---|
 | 2027-01-08 | Gabriel y Laura → Mariel | Dimensiones requeridas por muestras, útiles y vistas de operación; incógnitas identificadas |
 | 2027-01-15 | Mariel y Erik → Mariano y Thomy | Tabla de espacios, conectores y límites de energía por módulo; cada hueco con dueño |
-| 2027-01-22 | Thomy y Mariano → Leonardo | Contrato de mando, señales, estados y respuesta esperada ante pérdida de enlace |
+| 2027-01-22 | Mario Antizana y Dario → Laura y Thomy | Contrato de mando, señales, estados y respuesta esperada ante pérdida de enlace |
 | 2027-01-29 | Leonardo e Ivan → Omar | Cada fila de la [matriz de referencia](../03-requisitos.md) tiene responsable, método y fecha o justificación |
 
 **Ruta crítica:** disponibilidad y permisos → diseño compatible → acceso a piezas → integración → verificación → tomas continuas → entrega. Si el 2027-01-29 faltan fondos, plataforma aérea o taller, Omar revisa la viabilidad con cada titular. Si el 2027-04-09 falta integración, congelar mejoras y dedicar S08 a recuperar lo imprescindible. No sustituir una maniobra exigida por una simulación.

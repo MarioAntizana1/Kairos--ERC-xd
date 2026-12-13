@@ -12,6 +12,7 @@ Este bloque traduce el calendario histórico de 2026 en un plan de trabajo para 
 | [Materiales](04-materiales.md) | Inventario, préstamos y presupuesto de referencia. |
 | [Convocatoria](05-convocatoria.md) | Vacantes, fechas de selección y texto de difusión. |
 | [Tablero GitHub](06-tablero-github.md) | Configuración propuesta de GitHub Projects. |
+| [Capacidades por área](07-capacidades.md) | Experiencia del equipo, entregas iniciales y vacantes por confirmar. |
 
 ## Fuentes y supuestos
 

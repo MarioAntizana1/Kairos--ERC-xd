@@ -18,9 +18,11 @@ Propuesta para [Scrum](03-scrum.md) y la decisión D-ORG-06. Estado: pendiente d
 | Tarea independiente desde 2027-01-04 | Responsable propuesto | Primera entrega | Quién la usa |
 |---|---|---|---|
 | Definir espacio para muestras | Gabriel | 2027-01-08 · dimensiones y dudas | Mariel, para el plano |
-| Dibujar vistas de operación | Laura | 2027-01-08 · zonas de visibilidad | Karla, para cámaras |
+| Dibujar vistas de operación | Laura | 2027-01-08 · zonas de visibilidad | Jhon, para soportes |
+| Estimar alcance y carga del brazo | Alvaro | 2027-01-15 · límites de movimiento | Gabriel y Jhon, para pinza y anclajes |
+| Proponer señales del brazo | Dario | 2027-01-15 · estados de mando | Mario Antizana, para firmware |
 | Esbozar distribución eléctrica | Erik | 2027-01-15 · límites por módulo | Thomy y Mariano |
-| Redactar interfaz de navegación | Mario Antizana | 2027-01-15 · entradas, salidas y unidades | Thomy, para mando |
+| Redactar interfaz Pi–controladores | Mario Antizana | 2027-01-15 · entradas, salidas y unidades | Thomy, para registros |
 | Identificar préstamos y gastos | Alejandro | 2027-01-15 · dos escenarios | Omar, para priorizar |
 | Asignar requisitos del informe | Ivan | 2027-01-15 · índice con responsables | Todos los autores |
 

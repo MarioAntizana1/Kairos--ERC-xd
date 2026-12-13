@@ -28,7 +28,7 @@ El ERC 2026 terminó en septiembre. La [zona oficial](https://roverchallenge.eu/
 | Vídeo 2026-05-31 | 2027-05-07 originales; 2027-05-21 corte; 2027-05-24 envío | Sumy → Omar: enlace público accesible, formulario y acuse |
 | Resultado 2026-06-28; confirmar hasta 2026-07-05 | 2027-06-18 decisión interna de viaje; responder dentro de 24 h de invitación o antes si se exige | Omar y Sumy: confirmar plaza y pedir carta; no asumir clasificación |
 | Informe crítico 2026-07-26 | 2027-07-16 cierre; 2027-07-19 envío condicionado | Ivan y Mariano: informe final, matriz y RF definitivo con acuses |
-| Terreno previsto 2026-08-13; ciencia 2026-08-23 | 2027-08-06 borrador; 2027-08-16 informe científico | Gabriel: actualizar al recibir mapa; si se retrasa, consultar al ERC |
+| Terreno previsto 2026-08-13; ciencia 2026-08-23 | 2027-08-06 borrador; 2027-08-16 informe científico | Leonardo coordina con geología la actualización al recibir el mapa; Gabriel aporta la sección de muestreo |
 | Informe dron 2026-09-02 | 2027-08-26 | Mariano: informe de misión revisado por piloto |
 | Briefing 2026-09-03; final 2026-09-04 a 2026-09-06; presentación 2026-09-05 | 2027-08-20 presentación lista; 2027-08-27 disponibilidad operativa | Laura: turnos, dos observadores y acreditaciones. Viaje y briefing según nueva sede y agenda |
 | Resultados de campo: referencia de 2 h 30 tras recorrido | Objetivo +90 min, o antes si cambia la regla | Leonardo: fotos y reportes de exploración y AstroBio; registrar fin, canal y acuse |

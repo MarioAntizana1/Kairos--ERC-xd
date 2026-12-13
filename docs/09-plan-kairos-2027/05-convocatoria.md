@@ -4,13 +4,12 @@
 
 | Prioridad y plazas máximas | Motivo | Evaluador · primera entrega al 2027-02-12 |
 |---|---|---|
-| 1 · Dron y pilotaje, 1 | La documentación de visión no cubre toda la aeronave. El bloque aéreo valía 22/100 en vídeo | Mariano · plan de misión, permisos, piloto y suplente |
-| 1 · Manipulación y muestreo, 1 | Falta titular específico del brazo y útiles; el bloque valía 15/100 | Mariel · concepto de herramienta e interfaz con chasis |
-| 1 · Software embebido y control, 1 | Solo una persona figura en Software y Autonomía; validar apoyo de STEAM | Thomy · contrato de mando y criterios de fallo |
-| 2 · Geología y ciencia planetaria, 1 | Complementar el perfil biomédico con interpretación de terreno | Gabriel · mapa de objetivos y plantilla de reporte |
-| 2 · Radiofrecuencia, 1 condicional | Abrir solo si Mariano y Rodrigo no cubren el formulario y la revisión independiente | Erik · inventario de enlaces y fichas faltantes |
+| 1 · Dron y pilotaje, 1 | La documentación de visión no cubre toda la aeronave. El bloque aéreo valía 22/100 en vídeo | Mariano y asesor de vuelo · plan de misión, permisos, piloto y suplente |
+| 1 · Radiofrecuencia, 1 | El formulario preliminar era excluyente. Faltan titular técnico y revisión independiente | Erik y asesor RF · presupuesto de enlace y revisión de fichas |
+| 1 · ROS 2 y Nav2, 1 | Cubrir localización, planificación y navegación móvil. Valorar experiencia con LiDAR y cámaras | Mario Antizana y Laura · diagrama de navegación e interfaces con percepción |
+| 2 · Geología y ciencia planetaria, 1 | Definir interpretación del terreno y criterios de muestra | Leonardo y Gabriel · mapa de objetivos y plantilla de reporte |
 
-Si faltan piloto o especialista de seguridad, gestionar además asesoría universitaria competente. Si se cubren las cinco plazas, serían 25 integrantes. Con la [regla de referencia de 2026](../01-registro.md) del 75 %, verificar al menos 15 elegibles para 20 o 19 para 25. No inferir elegibilidad 2027 del semestre pasado. Revalidar exclusividad y tratamiento de egresados.
+Cubrir brazo y firmware internamente con Alvaro, Dario, Gabriel y Mario Antizana. Confirmar en S00 quién revisa tracción y calibración de cámaras; solicitar asesoría si falta experiencia. Si se cubren las cuatro plazas, serían 24 integrantes. Con la [regla de referencia de 2026](../01-registro.md) del 75 %, verificar al menos 15 elegibles para 20 o 18 para 24. Revalidar exclusividad y situación académica.
 
 ## Fechas de selección
 
@@ -31,7 +30,7 @@ Puntuar sobre 100: razonamiento técnico 35, caso y criterios 25, disponibilidad
 
 > **¡Únete a Kairos para el European Rover Challenge 2027!**
 >
-> Somos un equipo universitario que prepara un rover de exploración y una misión aérea. Buscamos estudiantes para dron y pilotaje, manipulación y muestreo, control embebido, geología y radiofrecuencia.
+> Somos un equipo universitario que prepara un rover de exploración y una misión aérea. Buscamos estudiantes para dron y pilotaje, navegación con ROS 2 y Nav2, geología y radiofrecuencia.
 >
 > Trabajaremos en ciclos de dos semanas, con mentor y una primera entrega en febrero. Dedicación orientativa: 6–8 horas semanales. Indica tu área, horario, experiencia o proyecto de curso y disponibilidad para trabajo presencial. La participación no garantiza viaje.
 >
