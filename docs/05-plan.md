@@ -8,10 +8,10 @@ La estructura de roles, el flujo de costes y el calendario de puertas están en 
 
 | Semana | Resultado esperado | Responsable sugerido |
 |---|---|---|
-| 1 | Lista académica revisada, supervisor, alias compartido, responsables y disponibilidad semanal. | Coordinación |
-| 2 | Árbol de producto de ambos vehículos, presupuesto inicial y los 71 requisitos distribuidos. | Sistemas y finanzas |
-| 3 | Plan de pruebas, inventario RF, evaluación de riesgos, lista de demostraciones que faltan. | Integración, pruebas y comunicaciones |
-| 4 | Primer informe en inglés, guion de vídeo y simulacro de evaluación con un revisor ajeno al equipo. | Documentación y líderes técnicos |
+| 1 | Lista académica revisada, supervisor, alias compartido, responsables y disponibilidad semanal. | PROJECT MANAGEMENT con STEAM para la inducción |
+| 2 | Árbol de producto de ambos vehículos, presupuesto inicial y los 71 requisitos distribuidos. | PROJECT MANAGEMENT con Sistemas y los líderes técnicos |
+| 3 | Plan de pruebas, inventario RF, evaluación de riesgos, lista de demostraciones que faltan. | Calidad e Integración con RF COMMUNICATIONS para el inventario |
+| 4 | Primer informe en inglés, guion de vídeo y plan de revisión independiente. | PROJECT MANAGEMENT para el informe y SOCIAL MEDIA DEPARTMENT para el guion |
 
 No hace falta una persona distinta por cada función. Cubrir además mecánica y manipulación, energía y seguridad, autonomía, piloto y dron, ciencia, material audiovisual, patrocinio y viaje. Asignar suplente para envío de documentos y cada función de campo.
 
@@ -30,21 +30,23 @@ Para cada entrega: congelar contenido siete días antes, revisar archivos tres d
 
 ## 3. Tablero de candidatura
 
-| Entrega | Responsable | Fecha 2027 / zona | Estado | Versión / acuse privado |
+Cada [equipo](08-organigrama.md) consolida el contenido indicado. Sistemas revisa las matrices con los equipos técnicos; Dirección representa a Kairos en los compromisos oficiales. Las personas responsables se registran en privado.
+
+| Entrega | Equipo propuesto | Fecha 2027 / zona | Estado | Versión / acuse privado |
 |---|---|---|---|---|
-| Registro y GDPR | — | Pendiente | Pendiente | — |
-| Informe preliminar y matriz | — | Pendiente | Pendiente | — |
-| RF preliminar | — | Pendiente | Pendiente | — |
-| Enlace público de vídeo | — | Pendiente | Pendiente | — |
-| Confirmación de asistencia | — | Pendiente | Pendiente | — |
-| Informe final y matriz | — | Pendiente | Pendiente | — |
-| RF final | — | Pendiente | Pendiente | — |
-| Plan científico | — | Pendiente | Pendiente | — |
-| Informe del dron | — | Pendiente | Pendiente | — |
-| Fotos de dron | — | Pendiente | Pendiente | — |
-| Informe de exploración | — | Pendiente | Pendiente | — |
-| Informe Astro-Bio | — | Pendiente | Pendiente | — |
-| Archivo de presentación | — | Pendiente | Pendiente | — |
+| Registro y GDPR | PROJECT MANAGEMENT | Pendiente | Pendiente | — |
+| Informe preliminar y matriz | PROJECT MANAGEMENT | Pendiente | Pendiente | — |
+| RF preliminar | RF COMMUNICATIONS | Pendiente | Pendiente | — |
+| Enlace público de vídeo | SOCIAL MEDIA DEPARTMENT | Pendiente | Pendiente | — |
+| Confirmación de asistencia | PROJECT MANAGEMENT | Pendiente | Pendiente | — |
+| Informe final y matriz | PROJECT MANAGEMENT | Pendiente | Pendiente | — |
+| RF final | RF COMMUNICATIONS | Pendiente | Pendiente | — |
+| Plan científico | BIO SCIENCE | Pendiente | Pendiente | — |
+| Informe del dron | DRONING TEAM | Pendiente | Pendiente | — |
+| Fotos de dron | DRONING TEAM | Pendiente | Pendiente | — |
+| Informe de exploración | BIO SCIENCE | Pendiente | Pendiente | — |
+| Informe Astro-Bio | BIO SCIENCE | Pendiente | Pendiente | — |
+| Archivo de presentación | SOCIAL MEDIA DEPARTMENT | Pendiente | Pendiente | — |
 
 ## 4. Fichas para copiar
 

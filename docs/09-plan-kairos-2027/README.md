@@ -1,6 +1,6 @@
 # Planificación Kairos · ERC 2027
 
-**Estado:** borrador de planificación · **Fecha:** 2026-12-12 · **Fase:** documental, sin ejecución.
+**Estado:** borrador de planificación · **Actualización:** 2026-12-21 · **Fase:** documental, sin ejecución.
 
 Este bloque traduce el calendario histórico de 2026 en un plan de trabajo para 2027. Las fechas del ERC son **proyecciones internas** hasta que la organización publique las bases. Los sprints, las compras, las pruebas y los envíos quedan `Pendientes` de autorización y de confirmación externa.
 
@@ -8,7 +8,7 @@ Este bloque traduce el calendario histórico de 2026 en un plan de trabajo para 
 |---|---|
 | [Calendario](01-calendario.md) | Proyección de hitos, 18 sprints y cierres internos. |
 | [Tareas individuales](02-tareas.md) | Entregables por persona y fecha. |
-| [Scrum adaptado](03-scrum.md) | Frentes paralelos, capacidad, ritmo y ruta crítica. |
+| [Scrum adaptado](03-scrum.md) | Coordinación de los nueve equipos, capacidad, ritmo y ruta crítica. |
 | [Materiales](04-materiales.md) | Inventario, préstamos y presupuesto de referencia. |
 | [Convocatoria](05-convocatoria.md) | Vacantes, fechas de selección y texto de difusión. |
 | [Tablero GitHub](06-tablero-github.md) | Configuración propuesta de GitHub Projects. |

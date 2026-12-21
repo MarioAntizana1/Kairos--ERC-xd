@@ -4,16 +4,19 @@
 
 ## Trabajo en paralelo desde S01
 
-| Área | Experiencia identificada | Entrega propuesta al 2027-01-15 |
+Según el [organigrama](../08-organigrama.md), PROJECT MANAGEMENT (PM) coordina los nueve equipos. La función educativa de STEAM es una propuesta. Las competencias declaradas no implican adscripción individual.
+
+| Equipo | Experiencia declarada o cobertura por confirmar | Entrega propuesta al 2027-01-15 |
 |---|---|---|
-| Manipulación | Brazo de seis grados de libertad, control de movimiento y prototipos educativos | Alcance, carga y señales de mando |
-| Muestreo | Diseño CAD aplicado a biónica y prototipado | Geometría de pinza y recipientes con supuestos por confirmar |
-| Plataforma | CAD, manufactura CNC, impresión 3D y calidad | Espacio para tracción y anclajes, procesos de taller disponibles |
-| Electrónica | Placas de control, motores, cableado e integración de equipos | Lista de motores, conectores y límites eléctricos previstos |
-| Firmware | C/C++, ESP32, Raspberry Pi y redes IoT | Interfaz entre ordenador y controladores |
-| Estación y datos | Desarrollo web, sensores, Python y análisis de trayectorias | Vistas del operador, variables, unidades y registros |
-| Ciencia y documentación | Coordinación de investigación, inglés y gestión de procesos | Preguntas científicas y matriz con responsables por requisito |
-| Gestión | Cotizaciones, logística, difusión y eventos | Inventario, posibles préstamos y cierre de postulaciones |
+| STEAM | Prototipos educativos; facilitación por confirmar | Ficha de taller de inducción con objetivo, materiales y criterio de aprendizaje |
+| SOCIAL MEDIA DEPARTMENT | Difusión y eventos | Calendario editorial y guion con permisos de imagen previstos |
+| PROJECT MANAGEMENT | Cotizaciones, logística, inglés y gestión de procesos | Inventario, préstamos posibles, cierre de postulaciones y matriz con responsables |
+| ELECTRONIC TEAM | Placas, motores, cableado, C/C++, ESP32 y Raspberry Pi | Límites eléctricos, conectores e interfaz de firmware con el ordenador |
+| MECHANICAL TEAM | CAD, CNC, impresión 3D, brazo de seis grados de libertad y prototipado | Espacio para tracción y anclajes, alcance y carga del brazo, geometría de pinza y recipientes |
+| SOFTWARE TEAM | Desarrollo web, Python y análisis de trayectorias; navegación por confirmar | Vistas del operador, variables, unidades y registros |
+| RF COMMUNICATIONS | Especialista en radiofrecuencia por confirmar | Inventario de radios, cables y requisitos de enlace |
+| BIO SCIENCE | Coordinación de investigación; geología por confirmar | Preguntas científicas y requisitos para las muestras |
+| DRONING TEAM | Pilotaje y habilitaciones por confirmar | Requisitos de misión aérea, plataforma prevista y permisos pendientes |
 
 ## Decisiones de cobertura
 

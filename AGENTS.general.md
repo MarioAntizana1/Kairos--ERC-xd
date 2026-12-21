@@ -73,20 +73,13 @@ El repositorio contiene hoy los primeros subproyectos: navegación autónoma, vi
 
 ## 4. Áreas y responsabilidades
 
-| Área | Qué cubre | Documento guía |
-|---|---|---|
-| Dirección y gestión | Alcance, presupuesto, plazos, riesgos, compras, trámites y comunicación | [07-organizacion.md](docs/07-organizacion.md) |
-| Mecánica | Chasis, estructura, suspensión, tren motriz, brazo, perforadora y airframe del dron | [08-organigrama.md](docs/08-organigrama.md) |
-| Electrónica | Potencia, control, sensórica, cableado y E-stop | [08-organigrama.md](docs/08-organigrama.md) |
-| Sistemas y software | Requisitos, arquitectura, ROS 2, autonomía, GCS y logs | [08-organigrama.md](docs/08-organigrama.md) |
-| Telecomunicaciones | RF, Wi-Fi, vídeo, telemetría y antenas | [08-organigrama.md](docs/08-organigrama.md) |
-| Ciencia | Geología, muestreo, Astro-Bio, análisis y pH/composición | [04-final.md](docs/04-final.md) |
-| Dron | Plataforma, vuelo, piloto, preflight y geocerca | [04-final.md](docs/04-final.md) |
-| Operaciones | GCS, roles de campo, turnos y entrenamiento | [04-final.md](docs/04-final.md) |
-| Seguridad / EHS | Riesgos, baterías, química, herramientas y campo | [07-organizacion.md](docs/07-organizacion.md) |
-| Calidad y V&V | Criterios, pruebas, evidencias y auditorías | [03-requisitos.md](docs/03-requisitos.md) |
+Usar los nombres y funciones del [organigrama de nueve equipos](docs/08-organigrama.md) para asignar entregables:
 
-Los roles, el RACI de costes y las puertas están en [07-organizacion.md](docs/07-organizacion.md). La vista funcional —mecánica, electrónica, sistemas, telecomunicaciones, gestión— está en [08-organigrama.md](docs/08-organigrama.md).
+- Coordinación y vínculo público: PROJECT MANAGEMENT, STEAM y SOCIAL MEDIA DEPARTMENT.
+- Ingeniería compartida: ELECTRONIC TEAM, MECHANICAL TEAM, SOFTWARE TEAM y RF COMMUNICATIONS.
+- Misiones especializadas: BIO SCIENCE y DRONING TEAM.
+
+Dirección, Sistemas e integración, Operaciones, Seguridad/EHS y Calidad/V&V son roles transversales, no equipos adicionales. Consultar [roles, RACI de costes y puertas](docs/07-organizacion.md).
 
 ## 5. Documentos clave
 

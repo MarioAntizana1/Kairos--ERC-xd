@@ -35,11 +35,13 @@ El ERC 2026 terminó en septiembre. La [zona oficial](https://roverchallenge.eu/
 
 **Actualización:** Ivan revisa zona oficial, boletines y preguntas vinculantes cada lunes desde 2026-12-14; Sumy cubre ausencias y revisa correo diariamente en ventanas abiertas. En 24 h de publicarse bases, anotar enlace, versión, hora y zona oficial, equivalencia Lima y diferencias. En 48 h Omar reajusta estas tablas y las individuales: adelantar cierres a D−7 días como mínimo para entregas fijas cuando la ventana lo permita. Si aún no abre el canal, dejar listo y enviar al abrir. En ventanas cortas priorizar el plazo oficial. No reciclar formularios.
 
-## Sprints · los tres frentes avanzan simultáneamente
+## Sprints · entregas de los nueve equipos
+
+Las columnas agrupan resultados, no equipos. PM coordina los plazos; cada entrega tiene un equipo responsable en el [tablero](06-tablero-github.md). El rol transversal de sistemas/integración revisa las interfaces entre equipos.
 
 Cada fila indica el resultado para la revisión del viernes. Las actividades físicas, compras, envíos y publicaciones son previsiones condicionadas a sus autorizaciones; hoy solo se planifica. Si no se abre ejecución, sustituir demos por protocolos y marcar el hito real en riesgo.
 
-| Sprint · inicio → revisión | Plataforma | Sistemas y misión | Gestión y clasificación |
+| Sprint · inicio → revisión | Diseño y montaje | Interfaces y misiones | Coordinación y clasificación |
 |---|---|---|---|
 | S00 · 2026-12-14 → 2026-12-18 | Brechas de chasis y energía | Cobertura de software, RF, vuelo y ciencia | Confirmar horas, suplentes y alcance G0; receso hasta 2027-01-03 |
 | S01 · 2027-01-04 → 2027-01-15 | Inventario y dimensiones | Requisitos G1 e interfaces preliminares | Convocatoria, presupuesto base y responsables por requisito |

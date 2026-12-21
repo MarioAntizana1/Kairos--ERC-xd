@@ -2,7 +2,7 @@
 
 [Índice](README.md) · Propuesta interna para la candidatura presencial al **European Rover Challenge 2027**. Complementa el [plan de trabajo](05-plan.md) y la [matriz de requisitos](03-requisitos.md). La vista funcional por áreas está en [Organigrama por áreas](08-organigrama.md).
 
-**Estado:** borrador para discusión · **Fecha:** 2026-12-12 · **Ámbito:** equipo Kairos (rover principal, dron, ciencia y operaciones) · **Fase:** planificación e investigación.
+**Estado:** borrador para discusión · **Fecha:** 2026-12-21 · **Ámbito:** equipo Kairos (rover principal, dron, ciencia y operaciones) · **Fase:** planificación e investigación.
 
 Este documento no introduce requisitos técnicos nuevos: las cifras del ERC se heredan de [04-final.md](04-final.md) y [03-requisitos.md](03-requisitos.md). Las propuestas internas se marcan como tales.
 
@@ -56,9 +56,9 @@ El ERC no evalúa solo el hardware. En la referencia 2026, la final repartía 30
 | Análisis de muestras | Química, mecánica, electrónica, programación | Protocolo científico, geología y Astro-Bio |
 | Alimentación | Electrónica, mecánica | Distribución, BMS, protecciones y térmica |
 
-## 2. Áreas técnicas que faltan
+## 2. Funciones que deben cubrir los equipos
 
-Además de completar lo que ya existe —estructura y fabricación dentro de chasis; BMS, distribución y protecciones dentro de alimentación—, faltan estas áreas:
+Estas funciones se distribuyen entre los nueve equipos de la sección 4. No son equipos adicionales.
 
 | Área | Qué incluye | Por qué es crítica |
 |---|---|---|
@@ -102,14 +102,16 @@ Cada línea debe producir una nota técnica con fuentes, supuestos, alternativas
 
 ### 3.1 Principios
 
-- **Un accountable por área.** Una persona responde por alcance, BOM, plazo y pruebas de cada subsistema, aunque reciba apoyo de varias disciplinas.
-- **El PM no sustituye a los líderes técnicos.** El PM es dueño del plan, el presupuesto y los riesgos; el ingeniero de sistemas es dueño de la coherencia técnica.
-- **Las disciplinas son transversales.** Mecánica, electrónica y software fijan estándares y apoyan a todos los subsistemas; no crean silos paralelos.
+- **Un responsable por entregable.** Cada equipo designa un referente y un suplente. Cuando colaboran varios equipos, acuerdan quién responde por el resultado.
+- **El PM coordina** plazos, dependencias, presupuesto y riesgos sin sustituir a los responsables técnicos.
+- **Sistemas/integración es un rol transversal**, abreviado «Sistemas» en las tablas. Revisa requisitos, interfaces y configuración con los equipos afectados. No constituye un décimo equipo.
 - **Seguridad con autoridad de veto.** Ninguna fecha justifica una operación insegura.
 - **Sin BOM y cotización no se compra.** Sin evidencia de prueba no se declara cumplimiento.
 - **Las decisiones se escriben.** El repositorio es la fuente única de verdad; los cambios de alcance o diseño pasan por el registro de decisiones.
 
 ### 3.2 Roles y responsabilidades
+
+La tabla describe funciones, no unidades del organigrama. Una persona puede asumir varios roles. En la matriz de costes, «líder de área» identifica al referente del equipo responsable del entregable.
 
 | Rol | Responsabilidad principal | Decide | Entregables |
 |---|---|---|---|
@@ -208,52 +210,44 @@ El coste no lo fija una sola persona: se construye en cadena y se aprueba con um
 - **Evidencia:** estados `Pendiente`, `Ejecutada`, `Aprobada`, `Fallida` u `Obsoleta`. Nada se declara probado sin evidencia.
 - **Idioma:** documentación interna en español; entregables del ERC en inglés, con revisión de un editor técnico.
 
-## 4. Organigrama por subsistemas
+## 4. Los nueve equipos de Kairos
 
-Para la vista funcional —mecánica, electrónica, sistemas, telecomunicaciones, gestión—, ver [Organigrama por áreas](08-organigrama.md).
+El [organigrama](08-organigrama.md) recoge los nueve nombres. Se propone el siguiente reparto de responsabilidades. Los subsistemas son productos compartidos, no equipos independientes.
+
+| Equipo | Responsabilidad propuesta |
+|---|---|
+| STEAM | Educación: diseñar talleres y apoyar la formación de nuevos integrantes. |
+| SOCIAL MEDIA DEPARTMENT | Comunicación pública, redes, vídeo y materiales de patrocinio. |
+| ELECTRONIC TEAM | Alimentación, protecciones, electrónica de control y conexión de sensores. |
+| MECHANICAL TEAM | Chasis, suspensión, tren motriz, brazo y mecanismos de muestreo. |
+| SOFTWARE TEAM | Percepción, autonomía, software de misión y estación de control. |
+| RF COMMUNICATIONS | Enlaces de mando, vídeo y telemetría, inventario y declaración RF. |
+| BIO SCIENCE | Pregunta científica, protocolo de muestreo, análisis e informe. |
+| DRONING TEAM | Propuesta de plataforma aérea, integración de la carga útil y seguridad de vuelo, según D-ORG-02. |
+| PROJECT MANAGEMENT | Coordinar a los nueve equipos, consolidar el plan y dar seguimiento a costes, riesgos y entregas. |
+
+### Organigrama por subsistemas
+
+Las flechas indican qué equipo consolida cada entrega, no una jerarquía de mando.
 
 ```mermaid
-flowchart TB
-    DIR["Dirección / Team Lead"]
-    PM["PM<br/>alcance, tiempo, costes y riesgos"]
-    SYS["Ingeniería de sistemas<br/>requisitos, interfaces y configuración"]
-
-    DIR --> PM
-    DIR --> SYS
-    DIR --> TEC
-    DIR --> TRA
-    DIR --> SOP
-
-    subgraph TEC["Líderes de subsistema"]
-        C["Chasis y estructura"]
-        ST["Suspensión y tren motriz"]
-        BP["Brazo y perforadora"]
-        NG["Navegación, percepción y GCS"]
-        EN["Energía y electrónica de potencia"]
-        CI["Ciencia y muestreo"]
-        DR["Dron"]
-    end
-
-    subgraph TRA["Transversales con autoridad"]
-        SAF["Seguridad<br/>autoridad de veto"]
-        QA["Calidad y verificación"]
-        RF["Comunicaciones y RF"]
-    end
-
-    subgraph SOP["Soporte"]
-        FIN["Finanzas y compras"]
-        LOG["Logística, trámites y viajes"]
-        DOC["Documentación y configuración"]
-        RH["RRHH y coordinación"]
-        COM["Comunicación y patrocinio"]
-    end
+flowchart LR
+    M[MECHANICAL TEAM] --> A[Chasis, brazo y perforadora]
+    E[ELECTRONIC TEAM] --> B[Potencia y control embebido]
+    S[SOFTWARE TEAM] --> C[Autonomía y estación de tierra]
+    R[RF COMMUNICATIONS] --> D[Enlaces de ambos vehículos]
+    BIO[BIO SCIENCE] --> F[Plan e informe científico]
+    DR[DRONING TEAM] --> G[Plataforma y misión aérea]
+    ST[STEAM] --> H[Formación y talleres]
+    SM[SOCIAL MEDIA DEPARTMENT] --> I[Vídeo y difusión]
+    PM[PROJECT MANAGEMENT] --> J[Plan, presupuesto y expediente]
 ```
 
-La estructura es una **matriz**: los líderes de subsistema son accountable de su módulo; los especialistas de disciplina —mecánica, electrónica y software— comparten estándares y apoyan a todos. Para evitar dos jefes, el líder de subsistema manda en su módulo y el especialista de disciplina asesora; el ingeniero de sistemas arbitra las interfaces.
+Por ejemplo, para el muestreo profundo, BIO SCIENCE define la muestra necesaria, MECHANICAL TEAM diseña la perforadora, ELECTRONIC TEAM especifica su alimentación y SOFTWARE TEAM define los comandos. El rol transversal de sistemas/integración revisa las interfaces y el PM coordina los plazos. Dirección resuelve los cambios de alcance.
 
-## 5. Equipo mínimo y combinación de roles
+## 5. Cobertura mínima y combinación de roles
 
-Con 4–6 personas se puede arrancar combinando funciones; para competir con margen, hacen falta suplentes en los roles de campo. No hace falta una persona por casilla, pero sí una persona accountable por casilla.
+Como propuesta de arranque, 4–6 personas podrían cubrir varias funciones de planificación. Los perfiles siguientes no modifican los nueve equipos ni implican plazas cubiertas. El PM debe contrastar la carga con las horas disponibles y evitar contar dos veces a quienes asuman varios roles.
 
 | Perfil mínimo | Puede cubrir | Nota |
 |---|---|---|
@@ -271,7 +265,7 @@ Para la final, cada rol de campo necesita suplente: piloto, operador de brazo, c
 
 | # | Acción | Responsable | Plazo | Salida |
 |---|---|---|---|---|
-| 1 | Nombrar PM e ingeniero de sistemas interinos | Dirección | Semana 1 | Acta de constitución |
+| 1 | Identificar referentes y suplentes de los nueve equipos y asignar el rol transversal de sistemas/integración | Dirección y PM | Semana 1 | Acta y fichas de equipo |
 | 2 | Decidir el alcance del dron (D-ORG-02) | Dirección | Semana 1 | Decisión registrada |
 | 3 | Asignar dueño a los 71 requisitos | Sistemas | Semana 2 | Matriz con responsables |
 | 4 | Construir BOM y presupuesto base | Líderes + Compras + Finanzas | Semana 2 | BOM y presupuesto |
@@ -291,7 +285,7 @@ Estas acciones se coordinan con las cuatro semanas de [05-plan.md](05-plan.md).
 | D-ORG-03 | Presupuesto y fuente de financiación | Compras, viaje y contingencia | Dirección / Finanzas | Pendiente |
 | D-ORG-04 | Sede y permisos para pruebas de campo | Plan de V&V | Operaciones / Cumplimiento | Pendiente |
 | D-ORG-05 | Umbral de aprobación de compras del PM | Agilidad frente a control | Dirección / Finanzas | Pendiente |
-| D-ORG-06 | Modelo de organización: líderes de subsistema o matriz pura | Responsabilidad y conflictos | Dirección | Pendiente; se propone líderes de subsistema |
+| D-ORG-06 | Designar referentes y suplentes de los nueve equipos y asignar el rol transversal de sistemas/integración | Responsabilidad e interfaces | Dirección y PM | Pendiente |
 | D-ORG-07 | Protocolo científico y análisis (pH, composición, Astro-Bio) | Instrumentos, masa y puntuación | Ciencia | Pendiente |
 | D-ORG-08 | ¿Se autoriza compra de hardware? | Lead time y compromiso de gasto | Dirección | Pendiente |
 
@@ -307,9 +301,9 @@ Estas acciones se coordinan con las cuatro semanas de [05-plan.md](05-plan.md).
 
 Las fuentes externas están en [06-fuentes.md](06-fuentes.md); los IDs `F-xx` y la trazabilidad de hardware, en los documentos de cada subproyecto. Este documento no duplica citas.
 
-## Anexo A · Ficha de área
+## Anexo A · Ficha de equipo
 
-Se completa una ficha por subsistema y se revisa en cada puerta.
+Cada uno de los nueve equipos completa una ficha y la revisa en cada puerta. Para los entregables compartidos, identifica al responsable y a los colaboradores.
 
 | Campo | Contenido |
 |---|---|
