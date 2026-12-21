@@ -4,50 +4,47 @@
 
 **2026-12-21 · Planificación ERC 2027.** Los nueve nombres proceden de la definición interna de Kairos. El reparto de funciones es una propuesta, no una exigencia del ERC ni una asignación de personas.
 
-## 1. Organigrama funcional
+<a id="1-organigrama-funcional"></a>
 
-Se propone un equipo directivo, **Dirección general**, y se mantienen los nueve equipos operativos con sus nombres actuales. Las líneas de esta vista agrupan por función; no indican subordinación.
+## 1. Vista de equipos
+
+En la estructura propuesta, los nueve equipos operativos dependen directamente de **Dirección General**. Ninguno está por encima de otro.
 
 ```mermaid
-flowchart LR
-    K[Kairos] --> DG[Dirección general]
-    K --> OP[Nueve equipos operativos]
-    OP --> A[Coordinación y vínculo público]
-    OP --> B[Ingeniería compartida]
-    OP --> C[Misiones especializadas]
-    A --> PM[PROJECT MANAGEMENT]
-    A --> ST[STEAM]
-    A --> SM[SOCIAL MEDIA DEPARTMENT]
-    B --> E[ELECTRONIC TEAM]
-    B --> M[MECHANICAL TEAM]
-    B --> S[SOFTWARE TEAM]
-    B --> R[RF COMMUNICATIONS]
-    C --> BIO[BIO SCIENCE]
-    C --> D[DRONING TEAM]
+flowchart TD
+    DG[Dirección General] --> PM[PROJECT MANAGEMENT]
+    DG --> ST[STEAM]
+    DG --> SM[SOCIAL MEDIA DEPARTMENT]
+    DG --> E[ELECTRONIC TEAM]
+    DG --> M[MECHANICAL TEAM]
+    DG --> S[SOFTWARE TEAM]
+    DG --> R[RF COMMUNICATIONS]
+    DG --> BIO[BIO SCIENCE]
+    DG --> D[DRONING TEAM]
 ```
 
 ## Propuesta de dirección y roles transversales
 
-**Propuesta pendiente de aprobación y nombramientos.** El recuadro reúne los seis cargos de Dirección general. Las flechas indican quién coordina a quién; Sistemas, Seguridad y Calidad intervienen en los nueve equipos sin sustituir a sus referentes.
+**Vista de roles por función · propuesta pendiente de aprobación y nombramientos.** Cada recuadro muestra quién ejerce la función y quién le da el relevo. Las flechas indican coordinación, no dos mandos simultáneos. Sistemas, Seguridad y Calidad intervienen en los nueve equipos sin sustituir a sus referentes.
 
 ```mermaid
 flowchart TD
-    subgraph DG[Dirección general]
-        TL[Líder del equipo] --> ING[Jefe de ingeniería]
-        TL --> SIS[Jefe de sistemas]
-        TL --> SEG[Jefe de seguridad]
-        TL --> CAL[Jefe de calidad]
-        TL --> ADM[Jefe de administración de proyecto]
+    subgraph DG[Dirección General]
+        TL["Líder del equipo<br/>Vicelíder del equipo"] --> ING["Jefe de ingeniería<br/>Vicejefe de ingeniería"]
+        TL --> SIS["Jefe de sistemas<br/>Vicejefe de sistemas"]
+        TL --> SEG["Jefe de seguridad<br/>Vicejefe de seguridad"]
+        TL --> CAL["Jefe de calidad<br/>Vicejefe de calidad"]
+        TL --> ADM["Jefe de administración de proyecto<br/>Vicejefe de administración de proyecto"]
     end
-    TL --> ST[STEAM]
-    TL --> SM[SOCIAL MEDIA DEPARTMENT]
-    ADM --> PM[PROJECT MANAGEMENT]
-    ING --> E[ELECTRONIC TEAM]
-    ING --> M[MECHANICAL TEAM]
-    ING --> S[SOFTWARE TEAM]
-    ING --> R[RF COMMUNICATIONS]
-    ING --> BIO[BIO SCIENCE]
-    ING --> DR[DRONING TEAM]
+    TL --> ST["STEAM<br/>Referente y vicerreferente"]
+    TL --> SM["SOCIAL MEDIA DEPARTMENT<br/>Referente y vicerreferente"]
+    ADM --> PM["PROJECT MANAGEMENT<br/>Referente y vicerreferente"]
+    ING --> E["ELECTRONIC TEAM<br/>Referente y vicerreferente"]
+    ING --> M["MECHANICAL TEAM<br/>Referente y vicerreferente"]
+    ING --> S["SOFTWARE TEAM<br/>Referente y vicerreferente"]
+    ING --> R["RF COMMUNICATIONS<br/>Referente y vicerreferente"]
+    ING --> BIO["BIO SCIENCE<br/>Referente y vicerreferente"]
+    ING --> DR["DRONING TEAM<br/>Referente y vicerreferente"]
 ```
 
 | Cargo en Dirección general | Responsabilidad y límites |
@@ -61,7 +58,7 @@ flowchart TD
 
 Por ejemplo, si cambia la masa de la carga útil, Ingeniería coordina el rediseño con DRONING TEAM y Sistemas comprueba el presupuesto de masa y las interfaces. Seguridad revisa el riesgo de vuelo; Calidad determina qué evidencia haría falta. Administración de proyecto estima el impacto en fechas y costes, y el líder del equipo decide si se modifica el alcance.
 
-Antes de adoptar la propuesta, acordar con los nueve líderes los límites de decisión, designar titulares y suplentes en privado y registrar la decisión en acta.
+Antes de adoptar la propuesta, acordar con los nueve equipos los límites de decisión y registrar en acta el acuerdo. Los nombres de titulares y vices se guardan en privado. El [protocolo de relevo y descanso](07-organizacion.md#relevo-y-descanso) establece cuándo cambia el mando, qué se puede decidir y cómo devolver los pendientes.
 
 ## 2. Funciones y entregables
 

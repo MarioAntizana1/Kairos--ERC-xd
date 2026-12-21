@@ -12,6 +12,8 @@ El Excel registra 20 personas: Dirección 1, STEAM 8, Mecánica 5, Electrónica 
 
 **Omar** prioriza como Product Owner; **Valeria** facilita como Scrum Master. Primero requisitos excluyentes y piezas que bloquean integración; después informe y vídeo; al final mejoras opcionales. Titular/suplente para coordinación: mecánica Mariel/Jhon, brazo Alvaro/Dario, energía Erik/Karla, firmware Mario Antizana/Erik, registros Thomy/Mario Vilca, estación Laura/Thomy, expediente RF y aéreo Mariano/Sumy, ciencia Leonardo/Gabriel, documentación Ivan/Valeria, comunicación Sumy/Rodrigo y finanzas Alejandro/Omar. Confirmar responsables técnicos y suplentes de las [cuatro especialidades](05-convocatoria.md) en S00. La coordinación documental no habilita a operar ni a validar diseños especializados.
 
+**Relevo para descanso.** Al planificar cada sprint, cada titular de los seis cargos directivos y cada referente de los nueve equipos operativos acuerda con su vice un bloque de descanso. En el tablero se anotan el inicio, el fin y las decisiones y pendientes que asume el vice. Durante ese bloque, las consultas van al vice; el titular no queda de guardia ni debe dar una segunda aprobación. Las horas de cobertura cuentan solo en la capacidad disponible del vice; si no alcanzan, se reduce el compromiso del sprint. Figurar como suplente técnico no equivale a un nombramiento de vice.
+
 ## Ritmo sugerido · hora de Lima
 
 - Primer lunes 19:00, 40 min: cada equipo elige tareas según horas disponibles. Cada una tiene responsable, revisor de otro equipo, fecha y criterio de aceptación.

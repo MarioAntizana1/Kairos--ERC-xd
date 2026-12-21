@@ -1,6 +1,6 @@
 # 07 · Organización, roles y gestión del proyecto
 
-[Índice](README.md) · Propuesta interna para la candidatura presencial al **European Rover Challenge 2027**. Complementa el [plan de trabajo](05-plan.md) y la [matriz de requisitos](03-requisitos.md). La vista funcional por áreas está en [Organigrama por áreas](08-organigrama.md).
+[Índice](README.md) · Propuesta interna para la candidatura presencial al **European Rover Challenge 2027**. Complementa el [plan de trabajo](05-plan.md) y la [matriz de requisitos](03-requisitos.md). El [organigrama](08-organigrama.md) distingue la vista de equipos de la vista de roles y sus relevos.
 
 **Estado:** borrador para discusión · **Fecha:** 2026-12-21 · **Ámbito:** equipo Kairos (rover principal, dron, ciencia y operaciones) · **Fase:** planificación e investigación.
 
@@ -121,6 +121,14 @@ Cada línea debe producir una nota técnica con fuentes, supuestos, alternativas
 | Jefe de seguridad | Prevención de riesgos de taller, laboratorio y campo | Veto de seguridad con comunicación directa al líder del equipo | Plan de seguridad, listas de comprobación y registro de incidentes |
 | Jefe de calidad | Criterios de aceptación, verificación y revisión de evidencias | Rechazo de evidencia insuficiente; solicita revisión independiente si participó en el diseño | Plan de pruebas, registro de evidencias e informes de revisión |
 | Jefe de administración de proyecto | Dirección de PROJECT MANAGEMENT: cronograma, presupuesto, riesgos y entregas | Prioridades dentro de la línea base; escala lo que la exceda | Plan, seguimiento presupuestario, registro de riesgos y actas |
+
+#### Relevo y descanso
+
+Se propone una pareja de personas distintas para cada uno de los seis cargos directivos y para el referente de cada uno de los nueve equipos. El [diagrama de roles](08-organigrama.md#propuesta-de-dirección-y-roles-transversales) identifica los quince pares. El vice no es un segundo aprobador: durante el relevo es el contacto y responde por las decisiones delegadas.
+
+1. **Antes del descanso:** titular y vice acuerdan inicio y fin del turno. En la ficha anotan entregas pendientes, próximas fechas, riesgos, decisiones que el vice puede tomar y a quién escalar las demás. El vice confirma la recepción y PM comunica al equipo quién queda a cargo. Si nadie puede cubrir el turno, PM reprograma las entregas; no cuenta al titular como disponible.
+2. **Durante el turno:** el titular descansa sin reuniones, mensajes ni obligación de aprobar. El vice coordina el trabajo ordinario dentro del alcance acordado. El relevo no autoriza gastos, firmas, compromisos externos ni cambios de línea base. Lo que exceda la delegación pasa a la autoridad competente disponible o queda pendiente; no se interrumpe el descanso para obtener una firma. El vice de Seguridad conserva el veto y el de Calidad puede rechazar evidencia insuficiente; nadie revisa en solitario su propio diseño.
+3. **Al regreso:** el vice entrega las decisiones tomadas, los bloqueos y la siguiente acción con responsable y fecha. El titular confirma la recepción; PM comunica el cierre del turno. Ambos acuerdan la próxima rotación para que el vice también descanse.
 
 **Funciones de apoyo.** No añaden jefaturas al equipo directivo.
 
@@ -315,7 +323,10 @@ Cada uno de los nueve equipos completa una ficha y la revisa en cada puerta. Par
 
 | Campo | Contenido |
 |---|---|
-| Responsable / suplente | |
+| Referente / vicerreferente | Designaciones en el registro privado. |
+| Turno de relevo | Inicio, fin, contacto de turno y confirmación de recepción. |
+| Autoridad delegada | Decisiones permitidas, límites y contacto para escalar. |
+| Traspaso y devolución | Pendientes, riesgos, decisiones tomadas, siguiente acción, responsable y fecha. |
 | Alcance | |
 | Interfaces | |
 | BOM y presupuesto | |
