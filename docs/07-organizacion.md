@@ -212,7 +212,7 @@ El coste no lo fija una sola persona: se construye en cadena y se aprueba con um
 
 ## 4. Los nueve equipos de Kairos
 
-El [organigrama](08-organigrama.md) recoge los nueve nombres. Se propone el siguiente reparto de responsabilidades. Los subsistemas son productos compartidos, no equipos independientes.
+El [organigrama](08-organigrama.md) recoge los nueve nombres. La [propuesta de dirección y roles transversales](08-organigrama.md#propuesta-de-dirección-y-roles-transversales) incluye el diagrama jerárquico y las atribuciones de Team Leader, Chief Engineer y Safety & Quality Lead. Está pendiente de aprobación. Se propone el siguiente reparto de responsabilidades. Los subsistemas son productos compartidos, no equipos independientes.
 
 | Equipo | Responsabilidad propuesta |
 |---|---|

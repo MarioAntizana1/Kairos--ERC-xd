@@ -24,6 +24,37 @@ flowchart LR
     C --> D[DRONING TEAM]
 ```
 
+## Propuesta de dirección y roles transversales
+
+**Estado: pendiente de discusión y aprobación por Kairos.** A diferencia de la vista funcional anterior, las flechas muestran una posible jerarquía de coordinación. Los tres roles no crean equipos ni implican nombramientos. Educación y Comunicación solo agrupa a STEAM y SOCIAL MEDIA DEPARTMENT.
+
+```mermaid
+flowchart TD
+    A[Team Leader]
+    A --> B[PROJECT MANAGEMENT]
+    A --> C[Chief Engineer / Systems Engineer]
+    A --> D["Safety & Quality Lead"]
+    A --> E[Educación y Comunicación]
+    E --> F[STEAM]
+    E --> G[SOCIAL MEDIA DEPARTMENT]
+    C --> H[ELECTRONIC TEAM]
+    C --> I[MECHANICAL TEAM]
+    C --> J[SOFTWARE TEAM]
+    C --> K[RF COMMUNICATIONS]
+    C --> L[BIO SCIENCE]
+    C --> M[DRONING TEAM]
+```
+
+| Rol propuesto | Responsabilidad y límites |
+|---|---|
+| **Team Leader** · Dirección | Representa a Kairos, fija prioridades estratégicas y resuelve conflictos de alcance y recursos. No puede anular un veto de seguridad. |
+| **Chief Engineer / Systems Engineer** · Sistemas e integración | Mantiene la arquitectura global, acuerda interfaces con los seis equipos técnicos y de misión y bloquea cambios incompatibles. Los líderes de equipo conservan las decisiones propias de su especialidad. |
+| **Safety & Quality Lead** · Seguridad y calidad | Reporta directamente a Dirección. Coordina prevención, criterios de aceptación y revisión de evidencias. Puede detener una actividad insegura o rechazar evidencia insuficiente. Si participó en el diseño, solicita una revisión independiente. |
+
+**PROJECT MANAGEMENT** coordina plazos, costes y dependencias de los nueve equipos. Por ejemplo, si cambia la masa de la carga útil, el Chief Engineer revisa la compatibilidad con DRONING TEAM, PM estima el impacto en el calendario y el Team Leader decide si hace falta ajustar el alcance. Seguridad conserva el veto.
+
+Antes de adoptar la propuesta, acordar con los nueve líderes los límites de decisión, designar titulares y suplentes en privado y registrar la decisión en acta.
+
 ## 2. Funciones y entregables
 
 | Equipo | De qué responde | Primera entrega documental |
