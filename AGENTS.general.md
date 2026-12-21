@@ -73,13 +73,13 @@ El repositorio contiene hoy los primeros subproyectos: navegación autónoma, vi
 
 ## 4. Áreas y responsabilidades
 
-Usar los nombres y funciones del [organigrama de nueve equipos](docs/08-organigrama.md) para asignar entregables:
+La **Dirección General** es el equipo directivo propuesto: el líder del equipo y los jefes de Ingeniería, Sistemas, Seguridad, Calidad y Administración de Proyecto. No se cuenta entre los **nueve equipos operativos** del [organigrama](docs/08-organigrama.md), a los que se asignan los entregables:
 
 - Coordinación y vínculo público: PROJECT MANAGEMENT, STEAM y SOCIAL MEDIA DEPARTMENT.
 - Ingeniería compartida: ELECTRONIC TEAM, MECHANICAL TEAM, SOFTWARE TEAM y RF COMMUNICATIONS.
 - Misiones especializadas: BIO SCIENCE y DRONING TEAM.
 
-Dirección, Sistemas e integración, Operaciones, Seguridad/EHS y Calidad/V&V son roles transversales, no equipos adicionales. Consultar [roles, RACI de costes y puertas](docs/07-organizacion.md).
+Integración de sistemas, Operaciones, Seguridad/EHS y Calidad/V&V son funciones transversales, no equipos operativos adicionales. Consultar [roles, RACI de costes y puertas](docs/07-organizacion.md).
 
 ## 5. Documentos clave
 

@@ -22,7 +22,7 @@ Esta carpeta sirve para preparar una candidatura universitaria presencial (*on-s
 5. [Plan de trabajo y plantillas editables](05-plan.md) — responsables, presupuesto, pruebas, riesgos y correo al organizador.
 6. [Fuentes, contradicciones y actualización a 2027](06-fuentes.md) — enlaces directos al reglamento, anexos, plantillas y resultados.
 7. [Organización, roles y gestión](07-organizacion.md) — áreas que faltan, responsables, costes, hitos, trámites y riesgos.
-8. [Organigrama de Kairos](08-organigrama.md) — nueve equipos, entregables, interfaces y funciones transversales.
+8. [Organigrama de Kairos](08-organigrama.md) — Dirección General propuesta y nueve equipos operativos, con sus entregables e interfaces.
 9. [Planificación Kairos 2027](09-plan-kairos-2027/README.md) — calendario por sprints, tareas por persona, Scrum, materiales y convocatoria.
 
 ## La cifra que orienta la preparación

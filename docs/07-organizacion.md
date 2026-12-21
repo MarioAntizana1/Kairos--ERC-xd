@@ -103,27 +103,33 @@ Cada línea debe producir una nota técnica con fuentes, supuestos, alternativas
 ### 3.1 Principios
 
 - **Un responsable por entregable.** Cada equipo designa un referente y un suplente. Cuando colaboran varios equipos, acuerdan quién responde por el resultado.
-- **El PM coordina** plazos, dependencias, presupuesto y riesgos sin sustituir a los responsables técnicos.
-- **Sistemas/integración es un rol transversal**, abreviado «Sistemas» en las tablas. Revisa requisitos, interfaces y configuración con los equipos afectados. No constituye un décimo equipo.
+- **Dirección general** reúne al líder del equipo y cinco jefes. En las tablas de gestión, «Dirección» identifica al líder del equipo como firmante y «PM» al jefe de administración de proyecto. Este último coordina plazos, dependencias, presupuesto y riesgos con el equipo operativo PROJECT MANAGEMENT.
+- **Ingeniería coordina el diseño; Sistemas vela por la integración.** El jefe de sistemas, abreviado «Sistemas» en las tablas, revisa requisitos, interfaces y configuración con los equipos afectados.
 - **Seguridad con autoridad de veto.** Ninguna fecha justifica una operación insegura.
 - **Sin BOM y cotización no se compra.** Sin evidencia de prueba no se declara cumplimiento.
 - **Las decisiones se escriben.** El repositorio es la fuente única de verdad; los cambios de alcance o diseño pasan por el registro de decisiones.
 
 ### 3.2 Roles y responsabilidades
 
-La tabla describe funciones, no unidades del organigrama. Una persona puede asumir varios roles. En la matriz de costes, «líder de área» identifica al referente del equipo responsable del entregable.
+**Dirección general (propuesta).** Estos seis cargos forman el equipo directivo; no implican nombramientos. En la matriz de costes, «líder de área» identifica al referente del equipo operativo responsable del entregable.
 
-| Rol | Responsabilidad principal | Decide | Entregables |
+| Cargo | Responsabilidad principal | Decide | Entregables |
 |---|---|---|---|
-| Dirección / Team Lead | Representación, relación con universidad, ERC y patrocinadores | Conflictos de alcance y compromisos externos | Acta de constitución, informes a sponsors, formularios firmados |
-| Project Manager (PM) | Alcance, cronograma, presupuesto, riesgos y entregas | Prioridades dentro de la línea base; escala lo que la exceda | Plan, Gantt, seguimiento de presupuesto, registro de riesgos, actas |
-| Ingeniería de sistemas | Requisitos, arquitectura, interfaces, presupuestos y configuración | Coherencia técnica e impacto de cambios | Matriz de 71 requisitos, ICD, presupuestos, línea base de configuración |
+| Líder del equipo | Representación ante la universidad, el ERC y los patrocinadores | Alcance, recursos y compromisos externos; respeta el veto de seguridad | Acta de constitución, informes y formularios firmados |
+| Jefe de ingeniería | Coordinación del diseño entre los equipos técnicos y de misión | Reparto del trabajo técnico y resolución de discrepancias de diseño dentro de las interfaces acordadas | Plan de diseño y acuerdos de revisión técnica |
+| Jefe de sistemas | Requisitos, arquitectura, interfaces y configuración global | Bloqueo de cambios incompatibles | Matriz de requisitos, acuerdos de interfaz y presupuestos de masa, energía y datos |
+| Jefe de seguridad | Prevención de riesgos de taller, laboratorio y campo | Veto de seguridad con comunicación directa al líder del equipo | Plan de seguridad, listas de comprobación y registro de incidentes |
+| Jefe de calidad | Criterios de aceptación, verificación y revisión de evidencias | Rechazo de evidencia insuficiente; solicita revisión independiente si participó en el diseño | Plan de pruebas, registro de evidencias e informes de revisión |
+| Jefe de administración de proyecto | Dirección de PROJECT MANAGEMENT: cronograma, presupuesto, riesgos y entregas | Prioridades dentro de la línea base; escala lo que la exceda | Plan, seguimiento presupuestario, registro de riesgos y actas |
+
+**Funciones de apoyo.** No añaden jefaturas al equipo directivo.
+
+| Función | Responsabilidad principal | Decide | Entregables |
+|---|---|---|---|
 | Finanzas / tesorería | Presupuesto consolidado, flujo de caja, contingencia y rendición | Recomienda; Dirección autoriza | Presupuesto, informes, recibos y rendición |
 | Compras | Cotizaciones, proveedores, órdenes y lead times | Proveedor dentro del presupuesto aprobado; PM valida | BOM maestro, comparativa de cotizaciones, registro de compras |
 | RRHH / coordinación | Altas, disponibilidad, suplentes, formación y clima del equipo | Asignaciones junto con el PM | Plantilla, onboarding, plan de suplentes |
 | Cumplimiento / trámites | Universidad, ERC, GDPR, RF, seguros, aduana y visados | Verifica y escala; Dirección firma | Calendario de cumplimiento y expedientes |
-| Calidad / V&V | Criterios de aceptación, plan de pruebas, evidencias y auditorías | Aceptación de pruebas y cierre de desviaciones | Plan de pruebas, registro de evidencias, informes de auditoría |
-| Seguridad / EHS | Riesgos, baterías, herramientas, química y operaciones de campo | Veto de seguridad | Plan de seguridad, checklists, registro de incidentes |
 | Comunicación / patrocinio | Informes, vídeo, redes, dossier de sponsors y difusión | Mensajes junto con Dirección | Plan de comunicación, vídeo, dossier de patrocinio |
 | Logística | Transporte, cajas, viajes, seguros y aduana | Coordina; PM aprueba | Plan logístico, lista de empaque, libro de viaje |
 
@@ -210,9 +216,11 @@ El coste no lo fija una sola persona: se construye en cadena y se aprueba con um
 - **Evidencia:** estados `Pendiente`, `Ejecutada`, `Aprobada`, `Fallida` u `Obsoleta`. Nada se declara probado sin evidencia.
 - **Idioma:** documentación interna en español; entregables del ERC en inglés, con revisión de un editor técnico.
 
-## 4. Los nueve equipos de Kairos
+## 4. Equipos de Kairos
 
-El [organigrama](08-organigrama.md) recoge los nueve nombres. La [propuesta de dirección y roles transversales](08-organigrama.md#propuesta-de-dirección-y-roles-transversales) incluye el diagrama jerárquico y las atribuciones de Team Leader, Chief Engineer y Safety & Quality Lead. Está pendiente de aprobación. Se propone el siguiente reparto de responsabilidades. Los subsistemas son productos compartidos, no equipos independientes.
+**Equipo directivo: Dirección general.** Reúne al líder del equipo, al jefe de ingeniería, al jefe de sistemas, al jefe de seguridad, al jefe de calidad y al jefe de administración de proyecto. El [organigrama propuesto](08-organigrama.md#propuesta-de-dirección-y-roles-transversales) muestra su relación con los equipos operativos. La estructura y los nombramientos están pendientes de aprobación.
+
+**Nueve equipos operativos.** Se conservan sus nombres y especialidades. Los subsistemas son productos compartidos, no equipos independientes.
 
 | Equipo | Responsabilidad propuesta |
 |---|---|
@@ -257,7 +265,7 @@ Como propuesta de arranque, 4–6 personas podrían cubrir varias funciones de p
 | Software | Autonomía, GCS, visión y logs | Una arquitectura única, no parches por módulo |
 | Ciencia | Protocolo, muestreo e informe | Con química o geología según el protocolo |
 | Dron | Plataforma, piloto y preflight | El payload de visión ya tiene subproyecto |
-| Transversal | Calidad, seguridad y documentación | Puede ser una o dos personas con veto |
+| Transversal | Calidad, seguridad y documentación | Seguridad puede vetar una actividad; Calidad puede rechazar evidencia insuficiente |
 
 Para la final, cada rol de campo necesita suplente: piloto, operador de brazo, ciencia, seguridad y enlace con jueces. Dos observadores deben poder transportar el rover, según la operación de 2026.
 
@@ -265,7 +273,7 @@ Para la final, cada rol de campo necesita suplente: piloto, operador de brazo, c
 
 | # | Acción | Responsable | Plazo | Salida |
 |---|---|---|---|---|
-| 1 | Identificar referentes y suplentes de los nueve equipos y asignar el rol transversal de sistemas/integración | Dirección y PM | Semana 1 | Acta y fichas de equipo |
+| 1 | Identificar referentes y suplentes de los nueve equipos y proponer titulares y suplentes para los seis cargos de Dirección general | Dirección y PM | Semana 1 | Acta y fichas de equipo |
 | 2 | Decidir el alcance del dron (D-ORG-02) | Dirección | Semana 1 | Decisión registrada |
 | 3 | Asignar dueño a los 71 requisitos | Sistemas | Semana 2 | Matriz con responsables |
 | 4 | Construir BOM y presupuesto base | Líderes + Compras + Finanzas | Semana 2 | BOM y presupuesto |
@@ -285,7 +293,7 @@ Estas acciones se coordinan con las cuatro semanas de [05-plan.md](05-plan.md).
 | D-ORG-03 | Presupuesto y fuente de financiación | Compras, viaje y contingencia | Dirección / Finanzas | Pendiente |
 | D-ORG-04 | Sede y permisos para pruebas de campo | Plan de V&V | Operaciones / Cumplimiento | Pendiente |
 | D-ORG-05 | Umbral de aprobación de compras del PM | Agilidad frente a control | Dirección / Finanzas | Pendiente |
-| D-ORG-06 | Designar referentes y suplentes de los nueve equipos y asignar el rol transversal de sistemas/integración | Responsabilidad e interfaces | Dirección y PM | Pendiente |
+| D-ORG-06 | Designar referentes y suplentes de los nueve equipos y proponer titulares y suplentes para los seis cargos de Dirección general | Responsabilidad e interfaces | Dirección y PM | Pendiente |
 | D-ORG-07 | Protocolo científico y análisis (pH, composición, Astro-Bio) | Instrumentos, masa y puntuación | Ciencia | Pendiente |
 | D-ORG-08 | ¿Se autoriza compra de hardware? | Lead time y compromiso de gasto | Dirección | Pendiente |
 

@@ -15,7 +15,7 @@ El equipo **Kairos** prepara su candidatura presencial al European Rover Challen
 | Asignar responsables, presupuestar y seguir las entregas | [Plan de trabajo y plantillas](docs/05-plan.md) |
 | Verificar un dato o actualizar la guía al publicarse las bases | [Reglamento, anexos y fuentes oficiales](docs/06-fuentes.md) |
 | Definir áreas, roles, costes, hitos y trámites | [Organización, roles y gestión](docs/07-organizacion.md) |
-| Consultar los nueve equipos, sus funciones y entregables | [Organigrama de Kairos](docs/08-organigrama.md) |
+| Consultar la Dirección General propuesta y los nueve equipos operativos | [Organigrama de Kairos](docs/08-organigrama.md) |
 | Organizar sprints, responsables y convocatoria | [Planificación Kairos 2027](docs/09-plan-kairos-2027/README.md) |
 
 ## Subproyectos

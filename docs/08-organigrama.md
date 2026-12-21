@@ -1,4 +1,4 @@
-# 08 · Organigrama de Kairos: nueve equipos
+# 08 · Organigrama de Kairos: Dirección general y nueve equipos operativos
 
 [Índice](README.md) · [Roles, costes y decisiones](07-organizacion.md) · [Plan de trabajo](05-plan.md)
 
@@ -6,13 +6,15 @@
 
 ## 1. Organigrama funcional
 
-Las líneas agrupan equipos por tipo de trabajo, no indican subordinación. PROJECT MANAGEMENT coordina a los nueve. Dirección representa a Kairos y resuelve conflictos de alcance; es un rol, no otro equipo.
+Se propone un equipo directivo, **Dirección general**, y se mantienen los nueve equipos operativos con sus nombres actuales. Las líneas de esta vista agrupan por función; no indican subordinación.
 
 ```mermaid
 flowchart LR
-    K[Kairos] --> A[Coordinación y vínculo público]
-    K --> B[Ingeniería compartida]
-    K --> C[Misiones especializadas]
+    K[Kairos] --> DG[Dirección general]
+    K --> OP[Nueve equipos operativos]
+    OP --> A[Coordinación y vínculo público]
+    OP --> B[Ingeniería compartida]
+    OP --> C[Misiones especializadas]
     A --> PM[PROJECT MANAGEMENT]
     A --> ST[STEAM]
     A --> SM[SOCIAL MEDIA DEPARTMENT]
@@ -26,32 +28,38 @@ flowchart LR
 
 ## Propuesta de dirección y roles transversales
 
-**Estado: pendiente de discusión y aprobación por Kairos.** A diferencia de la vista funcional anterior, las flechas muestran una posible jerarquía de coordinación. Los tres roles no crean equipos ni implican nombramientos. Educación y Comunicación solo agrupa a STEAM y SOCIAL MEDIA DEPARTMENT.
+**Propuesta pendiente de aprobación y nombramientos.** El recuadro reúne los seis cargos de Dirección general. Las flechas indican quién coordina a quién; Sistemas, Seguridad y Calidad intervienen en los nueve equipos sin sustituir a sus referentes.
 
 ```mermaid
 flowchart TD
-    A[Team Leader]
-    A --> B[PROJECT MANAGEMENT]
-    A --> C[Chief Engineer / Systems Engineer]
-    A --> D["Safety & Quality Lead"]
-    A --> E[Educación y Comunicación]
-    E --> F[STEAM]
-    E --> G[SOCIAL MEDIA DEPARTMENT]
-    C --> H[ELECTRONIC TEAM]
-    C --> I[MECHANICAL TEAM]
-    C --> J[SOFTWARE TEAM]
-    C --> K[RF COMMUNICATIONS]
-    C --> L[BIO SCIENCE]
-    C --> M[DRONING TEAM]
+    subgraph DG[Dirección general]
+        TL[Líder del equipo] --> ING[Jefe de ingeniería]
+        TL --> SIS[Jefe de sistemas]
+        TL --> SEG[Jefe de seguridad]
+        TL --> CAL[Jefe de calidad]
+        TL --> ADM[Jefe de administración de proyecto]
+    end
+    TL --> ST[STEAM]
+    TL --> SM[SOCIAL MEDIA DEPARTMENT]
+    ADM --> PM[PROJECT MANAGEMENT]
+    ING --> E[ELECTRONIC TEAM]
+    ING --> M[MECHANICAL TEAM]
+    ING --> S[SOFTWARE TEAM]
+    ING --> R[RF COMMUNICATIONS]
+    ING --> BIO[BIO SCIENCE]
+    ING --> DR[DRONING TEAM]
 ```
 
-| Rol propuesto | Responsabilidad y límites |
+| Cargo en Dirección general | Responsabilidad y límites |
 |---|---|
-| **Team Leader** · Dirección | Representa a Kairos, fija prioridades estratégicas y resuelve conflictos de alcance y recursos. No puede anular un veto de seguridad. |
-| **Chief Engineer / Systems Engineer** · Sistemas e integración | Mantiene la arquitectura global, acuerda interfaces con los seis equipos técnicos y de misión y bloquea cambios incompatibles. Los líderes de equipo conservan las decisiones propias de su especialidad. |
-| **Safety & Quality Lead** · Seguridad y calidad | Reporta directamente a Dirección. Coordina prevención, criterios de aceptación y revisión de evidencias. Puede detener una actividad insegura o rechazar evidencia insuficiente. Si participó en el diseño, solicita una revisión independiente. |
+| Líder del equipo | Representa a Kairos y decide sobre alcance, recursos y compromisos externos. No puede anular un veto de seguridad. |
+| Jefe de ingeniería | Coordina el diseño entre equipos técnicos y de misión. Cada referente conserva las decisiones de su especialidad dentro de las interfaces acordadas. |
+| Jefe de sistemas | Mantiene requisitos, arquitectura, interfaces y configuración global. Puede bloquear un cambio incompatible hasta que se resuelva. |
+| Jefe de seguridad | Revisa los riesgos y puede detener una actividad insegura. Eleva los riesgos directamente al líder del equipo. |
+| Jefe de calidad | Define criterios de aceptación, revisa las evidencias y puede rechazarlas si no bastan. Solicita revisión independiente si participó en el diseño. |
+| Jefe de administración de proyecto | Dirige PROJECT MANAGEMENT, que consolida el calendario, los costes, las dependencias y los riesgos de los nueve equipos. Escala los cambios que exceden la línea base. |
 
-**PROJECT MANAGEMENT** coordina plazos, costes y dependencias de los nueve equipos. Por ejemplo, si cambia la masa de la carga útil, el Chief Engineer revisa la compatibilidad con DRONING TEAM, PM estima el impacto en el calendario y el Team Leader decide si hace falta ajustar el alcance. Seguridad conserva el veto.
+Por ejemplo, si cambia la masa de la carga útil, Ingeniería coordina el rediseño con DRONING TEAM y Sistemas comprueba el presupuesto de masa y las interfaces. Seguridad revisa el riesgo de vuelo; Calidad determina qué evidencia haría falta. Administración de proyecto estima el impacto en fechas y costes, y el líder del equipo decide si se modifica el alcance.
 
 Antes de adoptar la propuesta, acordar con los nueve líderes los límites de decisión, designar titulares y suplentes en privado y registrar la decisión en acta.
 
@@ -80,8 +88,8 @@ Antes de adoptar la propuesta, acordar con los nueve líderes los límites de de
 | Datos científicos | BIO SCIENCE | Mecánica documenta manipulación y limpieza; Electrónica, instrumentos; Software, identificación, unidades y registro. |
 | Misión aérea | DRONING TEAM | Mecánica entrega masa y anclajes; Electrónica, potencia; Software, percepción; RF, cobertura y pérdida de enlace. Droning consolida los límites. |
 | Taller público | STEAM | El equipo técnico revisa el contenido. Social Media prepara la convocatoria y verifica permisos de imagen. |
-| Vídeo de candidatura | SOCIAL MEDIA DEPARTMENT | Cada equipo identifica qué puede demostrar. Calidad revisa el respaldo de cada afirmación y PM controla la versión de envío. |
-| Expediente y presupuesto | PROJECT MANAGEMENT | Cada equipo mantiene su documentación y BOM. Dentro de PROJECT MANAGEMENT, Finanzas consolida la cifra final y el PM prioriza y coordina fechas; Dirección decide compromisos externos. |
+| Vídeo de candidatura | SOCIAL MEDIA DEPARTMENT | Cada equipo identifica qué puede demostrar. Calidad revisa el respaldo de cada afirmación y PROJECT MANAGEMENT controla la versión de envío. |
+| Expediente y presupuesto | PROJECT MANAGEMENT | Cada equipo mantiene su documentación y BOM. Finanzas consolida la cifra final en PROJECT MANAGEMENT; el jefe de administración de proyecto prioriza y coordina fechas. El líder del equipo decide los compromisos externos. |
 
 ## 4. Autoridad y seguimiento
 
@@ -90,6 +98,6 @@ Antes de adoptar la propuesta, acordar con los nueve líderes los límites de de
 - **Calidad y V&V** define criterios y puede rechazar evidencia insuficiente. En esta fase la evidencia queda **Pendiente**.
 - **Dirección** decide alcance, alianzas y gasto. El reparto no autoriza compras ni ejecución. Véase el [RACI de costes](07-organizacion.md).
 
-En cada revisión semanal, PROJECT MANAGEMENT registra por entrega: **equipo, titular, suplente, fecha, dependencia, criterio de aceptación y enlace**. Las designaciones personales quedan pendientes en el registro privado. Si dos equipos discrepan, Sistemas documenta alternativas técnicas y PM escala a Dirección los efectos sobre plazo, alcance o presupuesto.
+En cada revisión semanal, PROJECT MANAGEMENT registra por entrega: **equipo, titular, suplente, fecha, dependencia, criterio de aceptación y enlace**. Las designaciones personales quedan pendientes en el registro privado. Si dos equipos discrepan, Ingeniería coordina las alternativas, Sistemas documenta su efecto en las interfaces y el jefe de administración de proyecto eleva al líder del equipo los cambios de plazo, alcance o presupuesto que excedan la línea base.
 
 [Requisitos](03-requisitos.md) · [Misiones](04-final.md) · [Fuentes externas](06-fuentes.md) · [Planificación por sprints](09-plan-kairos-2027/README.md)
