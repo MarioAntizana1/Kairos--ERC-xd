@@ -1,4 +1,4 @@
-# Scrum adaptado a Kairos · nueve equipos, un calendario
+# Scrum adaptado a Kairos · diez equipos, un calendario
 
 [Calendario](01-calendario.md) · [Asignaciones](02-tareas.md) · [Decisiones de organización](../07-organizacion.md)
 
@@ -6,13 +6,13 @@ Recomiendo **Scrum quincenal para diseño e integración, Kanban para préstamos
 
 ## Capacidad propuesta
 
-El Excel registra 20 personas: Dirección 1, STEAM 8, Mecánica 5, Electrónica 2, Software 1 y Documentación 3. Suman **186 h/semana** declaradas en una ficha de 2026-I. Son categorías históricas, no asignaciones para 2027. PM coordina a los [nueve equipos](07-capacidades.md) y consolida sus horas. Sistemas/integración es un rol transversal: revisa interfaces y dependencias con los equipos afectados, sin plantilla ni capacidad propias.
+El Excel registra 20 personas: Dirección 1, STEAM 8, Mecánica 5, Electrónica 2, Software 1 y Documentación 3. Suman **186 h/semana** declaradas en una ficha de 2026-I. Son categorías históricas, no asignaciones para 2027. PM coordina a los [diez equipos](07-capacidades.md) y consolida sus horas. El líder de sistemas revisa interfaces y dependencias con los equipos afectados, sin plantilla ni capacidad propias.
 
 > Supuesto: comprometer como máximo el 70 % de las horas confirmadas por persona, descontando ausencias y redondeando hacia abajo. Con 5 h semanales serían 7 h por quincena. Si alguien apoya a varios equipos, repartir esas 7 h sin duplicarlas. Excluir vacantes. S00 dura una semana. ¿Qué disponibilidad se mantiene durante vacaciones y exámenes?
 
 **Omar** prioriza como Product Owner; **Valeria** facilita como Scrum Master. Primero requisitos excluyentes y piezas que bloquean integración; después informe y vídeo; al final mejoras opcionales. Titular/suplente para coordinación: mecánica Mariel/Jhon, brazo Alvaro/Dario, energía Erik/Karla, firmware Mario Antizana/Erik, registros Thomy/Mario Vilca, estación Laura/Thomy, expediente RF y aéreo Mariano/Sumy, ciencia Leonardo/Gabriel, documentación Ivan/Valeria, comunicación Sumy/Rodrigo y finanzas Alejandro/Omar. Confirmar responsables técnicos y suplentes de las [cuatro especialidades](05-convocatoria.md) en S00. La coordinación documental no habilita a operar ni a validar diseños especializados.
 
-**Relevo para descanso.** Al planificar cada sprint, cada titular de los seis cargos directivos y cada referente de los nueve equipos operativos acuerda con su vice un bloque de descanso. En el tablero se anotan el inicio, el fin y las decisiones y pendientes que asume el vice. Durante ese bloque, las consultas van al vice; el titular no queda de guardia ni debe dar una segunda aprobación. Las horas de cobertura cuentan solo en la capacidad disponible del vice; si no alcanzan, se reduce el compromiso del sprint. Figurar como suplente técnico no equivale a un nombramiento de vice.
+**Relevo para descanso.** Al planificar cada sprint, cada titular de los seis cargos directivos y cada referente de los diez equipos operativos acuerda con su vice un bloque de descanso. En el tablero se anotan el inicio, el fin y las decisiones y pendientes que asume el vice. Durante ese bloque, las consultas van al vice; el titular no queda de guardia ni debe dar una segunda aprobación. Las horas de cobertura cuentan solo en la capacidad disponible del vice; si no alcanzan, se reduce el compromiso del sprint. Figurar como suplente técnico no equivale a un nombramiento de vice.
 
 ## Ritmo sugerido · hora de Lima
 

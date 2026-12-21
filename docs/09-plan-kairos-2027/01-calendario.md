@@ -35,7 +35,7 @@ El ERC 2026 terminó en septiembre. La [zona oficial](https://roverchallenge.eu/
 
 **Actualización:** Ivan revisa zona oficial, boletines y preguntas vinculantes cada lunes desde 2026-12-14; Sumy cubre ausencias y revisa correo diariamente en ventanas abiertas. En 24 h de publicarse bases, anotar enlace, versión, hora y zona oficial, equivalencia Lima y diferencias. En 48 h Omar reajusta estas tablas y las individuales: adelantar cierres a D−7 días como mínimo para entregas fijas cuando la ventana lo permita. Si aún no abre el canal, dejar listo y enviar al abrir. En ventanas cortas priorizar el plazo oficial. No reciclar formularios.
 
-## Sprints · entregas de los nueve equipos
+## Sprints · entregas de los diez equipos
 
 Las columnas agrupan resultados, no equipos. PM coordina los plazos; cada entrega tiene un equipo responsable en el [tablero](06-tablero-github.md). El rol transversal de sistemas/integración revisa las interfaces entre equipos.
 

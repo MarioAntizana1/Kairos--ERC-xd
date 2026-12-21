@@ -1,8 +1,8 @@
-# GitHub Projects · un tablero para los nueve equipos
+# GitHub Projects · un tablero para los diez equipos
 
 Propuesta para [Scrum](03-scrum.md) y la decisión D-ORG-06. Estado: pendiente de configuración. [Calendario](01-calendario.md) · [Responsables](02-tareas.md).
 
-PROJECT MANAGEMENT coordina el tablero. El campo `Equipo` admite un único responsable entre los [nueve equipos](07-capacidades.md). Registrar los apoyos y la revisión transversal de sistemas/integración en la descripción, sin duplicar tarjetas ni horas.
+PROJECT MANAGEMENT coordina el tablero. El campo `Equipo` admite un único responsable entre los [diez equipos](07-capacidades.md). Registrar los apoyos y la revisión de interfaces del líder de sistemas en la descripción, sin duplicar tarjetas ni horas.
 
 ## Configuración inicial propuesta para 2026-12-14
 

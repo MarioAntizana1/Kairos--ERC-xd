@@ -4,7 +4,7 @@
 
 **2026-12-18 · todos:** confirmar horas para 2027, exámenes, experiencia, disponibilidad presencial, suplente y restricciones. Cada columna vence en la fecha de cabecera. En sprints intermedios, presentar la parte correspondiente al [sprint](01-calendario.md). En S01, Alvaro define el alcance del brazo, Dario sus señales y Gabriel el tamaño de la herramienta en paralelo. El 2027-01-22 contrastan el diseño con el espacio reservado por Jhon y el presupuesto de potencia de Erik.
 
-PROJECT MANAGEMENT coordina las [entregas de los nueve equipos](07-capacidades.md). En S00 debe confirmar quién prepara la ficha educativa propuesta para STEAM y quién revisa las interfaces como rol transversal de sistemas/integración. Las tareas individuales no fijan la pertenencia a un equipo.
+PROJECT MANAGEMENT coordina las [entregas de los diez equipos](07-capacidades.md). En S00 debe confirmar quién prepara la ficha educativa propuesta para STEAM y quién asume el liderazgo de sistemas para revisar las interfaces. Las tareas individuales no fijan la pertenencia a un equipo.
 
 ## S01–S06 · diseño e informe
 

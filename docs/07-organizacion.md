@@ -58,7 +58,7 @@ El ERC no evalúa solo el hardware. En la referencia 2026, la final repartía 30
 
 ## 2. Funciones que deben cubrir los equipos
 
-Estas funciones se distribuyen entre los nueve equipos de la sección 4. No son equipos adicionales.
+Estas funciones se distribuyen entre los diez equipos de la sección 4. No son equipos adicionales.
 
 | Área | Qué incluye | Por qué es crítica |
 |---|---|---|
@@ -103,9 +103,9 @@ Cada línea debe producir una nota técnica con fuentes, supuestos, alternativas
 ### 3.1 Principios
 
 - **Un responsable por entregable.** Cada equipo designa un referente y un suplente. Cuando colaboran varios equipos, acuerdan quién responde por el resultado.
-- **Dirección general** reúne al líder del equipo y cinco jefes. En las tablas de gestión, «Dirección» identifica al líder del equipo como firmante y «PM» al jefe de administración de proyecto. Este último coordina plazos, dependencias, presupuesto y riesgos con el equipo operativo PROJECT MANAGEMENT.
-- **Ingeniería coordina el diseño; Sistemas vela por la integración.** El jefe de sistemas, abreviado «Sistemas» en las tablas, revisa requisitos, interfaces y configuración con los equipos afectados.
-- **Seguridad con autoridad de veto.** Ninguna fecha justifica una operación insegura.
+- **Dirección general** reúne al líder del equipo y cinco líderes de área. En las tablas de gestión, «Dirección» identifica al líder del equipo como firmante y «PM» al líder de administración de proyectos. Este último coordina plazos, dependencias, presupuesto y riesgos con el equipo operativo PROJECT MANAGEMENT.
+- **Ingeniería coordina el diseño; Sistemas vela por la integración.** El líder de sistemas, abreviado «Sistemas» en las tablas, revisa requisitos, interfaces y configuración con los equipos afectados.
+- **Seguridad y calidad con autoridad propia.** Ninguna fecha justifica una operación insegura; la evidencia insuficiente no se aprueba.
 - **Sin BOM y cotización no se compra.** Sin evidencia de prueba no se declara cumplimiento.
 - **Las decisiones se escriben.** El repositorio es la fuente única de verdad; los cambios de alcance o diseño pasan por el registro de decisiones.
 
@@ -115,19 +115,19 @@ Cada línea debe producir una nota técnica con fuentes, supuestos, alternativas
 
 | Cargo | Responsabilidad principal | Decide | Entregables |
 |---|---|---|---|
-| Líder del equipo | Representación ante la universidad, el ERC y los patrocinadores | Alcance, recursos y compromisos externos; respeta el veto de seguridad | Acta de constitución, informes y formularios firmados |
-| Jefe de ingeniería | Coordinación del diseño entre los equipos técnicos y de misión | Reparto del trabajo técnico y resolución de discrepancias de diseño dentro de las interfaces acordadas | Plan de diseño y acuerdos de revisión técnica |
-| Jefe de sistemas | Requisitos, arquitectura, interfaces y configuración global | Bloqueo de cambios incompatibles | Matriz de requisitos, acuerdos de interfaz y presupuestos de masa, energía y datos |
-| Jefe de seguridad | Prevención de riesgos de taller, laboratorio y campo | Veto de seguridad con comunicación directa al líder del equipo | Plan de seguridad, listas de comprobación y registro de incidentes |
-| Jefe de calidad | Criterios de aceptación, verificación y revisión de evidencias | Rechazo de evidencia insuficiente; solicita revisión independiente si participó en el diseño | Plan de pruebas, registro de evidencias e informes de revisión |
-| Jefe de administración de proyecto | Dirección de PROJECT MANAGEMENT: cronograma, presupuesto, riesgos y entregas | Prioridades dentro de la línea base; escala lo que la exceda | Plan, seguimiento presupuestario, registro de riesgos y actas |
+| Líder del equipo | Representación ante la universidad, el ERC y los patrocinadores | Alcance, recursos y compromisos externos; respeta el veto de seguridad y calidad | Acta de constitución, informes y formularios firmados |
+| Líder de ingeniería | Coordinación del diseño de los seis equipos de Ingeniería | Reparto del trabajo técnico y resolución de discrepancias de diseño dentro de las interfaces acordadas | Plan de diseño y acuerdos de revisión técnica |
+| Líder de sistemas | Requisitos, arquitectura, interfaces y configuración global | Bloqueo de cambios incompatibles | Matriz de requisitos, acuerdos de interfaz y presupuestos de masa, energía y datos |
+| Líder de seguridad y calidad | Prevención de riesgos de taller, laboratorio y campo; criterios de aceptación y revisión de evidencias | Veto de seguridad; rechazo de evidencia insuficiente; solicita revisión independiente si participó en el diseño | Plan de seguridad, listas de comprobación, registro de incidentes, plan de pruebas e informes de revisión |
+| Líder de administración de proyectos | Dirección de PROJECT MANAGEMENT: cronograma, presupuesto, riesgos y entregas | Prioridades dentro de la línea base; escala lo que la exceda | Plan, seguimiento presupuestario, registro de riesgos y actas |
+| Líder de educación y comunicaciones | Coordinación de STEAM y SOCIAL MEDIA DEPARTMENT | Prioridades de talleres, formación, redes, vídeo y materiales de patrocinio dentro del alcance aprobado | Plan educativo, calendario editorial y guion de vídeo |
 
 #### Relevo y descanso
 
-Se propone una pareja de personas distintas para cada uno de los seis cargos directivos y para el referente de cada uno de los nueve equipos. El [diagrama de roles](08-organigrama.md#propuesta-de-dirección-y-roles-transversales) identifica los quince pares. El vice no es un segundo aprobador: durante el relevo es el contacto y responde por las decisiones delegadas.
+Se propone una pareja de personas distintas para cada uno de los seis cargos directivos y para el referente de cada uno de los diez equipos. El [diagrama de roles](08-organigrama.md#2-vista-de-roles-por-función) identifica los dieciséis pares. El vice no es un segundo aprobador: durante el relevo es el contacto y responde por las decisiones delegadas.
 
 1. **Antes del descanso:** titular y vice acuerdan inicio y fin del turno. En la ficha anotan entregas pendientes, próximas fechas, riesgos, decisiones que el vice puede tomar y a quién escalar las demás. El vice confirma la recepción y PM comunica al equipo quién queda a cargo. Si nadie puede cubrir el turno, PM reprograma las entregas; no cuenta al titular como disponible.
-2. **Durante el turno:** el titular descansa sin reuniones, mensajes ni obligación de aprobar. El vice coordina el trabajo ordinario dentro del alcance acordado. El relevo no autoriza gastos, firmas, compromisos externos ni cambios de línea base. Lo que exceda la delegación pasa a la autoridad competente disponible o queda pendiente; no se interrumpe el descanso para obtener una firma. El vice de Seguridad conserva el veto y el de Calidad puede rechazar evidencia insuficiente; nadie revisa en solitario su propio diseño.
+2. **Durante el turno:** el titular descansa sin reuniones, mensajes ni obligación de aprobar. El vice coordina el trabajo ordinario dentro del alcance acordado. El relevo no autoriza gastos, firmas, compromisos externos ni cambios de línea base. Lo que exceda la delegación pasa a la autoridad competente disponible o queda pendiente; no se interrumpe el descanso para obtener una firma. El vice de Seguridad y Calidad conserva el veto y puede rechazar evidencia insuficiente; nadie revisa en solitario su propio diseño.
 3. **Al regreso:** el vice entrega las decisiones tomadas, los bloqueos y la siguiente acción con responsable y fecha. El titular confirma la recepción; PM comunica el cierre del turno. Ambos acuerdan la próxima rotación para que el vice también descanse.
 
 **Funciones de apoyo.** No añaden jefaturas al equipo directivo.
@@ -226,9 +226,9 @@ El coste no lo fija una sola persona: se construye en cadena y se aprueba con um
 
 ## 4. Equipos de Kairos
 
-**Equipo directivo: Dirección general.** Reúne al líder del equipo, al jefe de ingeniería, al jefe de sistemas, al jefe de seguridad, al jefe de calidad y al jefe de administración de proyecto. El [organigrama propuesto](08-organigrama.md#propuesta-de-dirección-y-roles-transversales) muestra su relación con los equipos operativos. La estructura y los nombramientos están pendientes de aprobación.
+**Equipo directivo: Dirección general.** Reúne al líder del equipo, al líder de ingeniería, al líder de sistemas, al líder de administración de proyectos, al líder de seguridad y calidad y al líder de educación y comunicaciones. El [organigrama propuesto](08-organigrama.md#2-vista-de-roles-por-función) muestra su relación con los equipos operativos. La estructura y los nombramientos están pendientes de aprobación.
 
-**Nueve equipos operativos.** Se conservan sus nombres y especialidades. Los subsistemas son productos compartidos, no equipos independientes.
+**Diez equipos operativos.** Se conservan sus nombres y especialidades. Los subsistemas son productos compartidos, no equipos independientes. SECURITY AND QUALITY TEAM es el equipo operativo nuevo de esta propuesta.
 
 | Equipo | Responsabilidad propuesta |
 |---|---|
@@ -240,7 +240,8 @@ El coste no lo fija una sola persona: se construye en cadena y se aprueba con um
 | RF COMMUNICATIONS | Enlaces de mando, vídeo y telemetría, inventario y declaración RF. |
 | BIO SCIENCE | Pregunta científica, protocolo de muestreo, análisis e informe. |
 | DRONING TEAM | Propuesta de plataforma aérea, integración de la carga útil y seguridad de vuelo, según D-ORG-02. |
-| PROJECT MANAGEMENT | Coordinar a los nueve equipos, consolidar el plan y dar seguimiento a costes, riesgos y entregas. |
+| PROJECT MANAGEMENT | Coordinar a los diez equipos, consolidar el plan y dar seguimiento a costes, riesgos y entregas. |
+| SECURITY AND QUALITY TEAM | Prevención de riesgos, seguridad de campo y taller, criterios de aceptación, verificación y evidencias. |
 
 ### Organigrama por subsistemas
 
@@ -257,13 +258,14 @@ flowchart LR
     ST[STEAM] --> H[Formación y talleres]
     SM[SOCIAL MEDIA DEPARTMENT] --> I[Vídeo y difusión]
     PM[PROJECT MANAGEMENT] --> J[Plan, presupuesto y expediente]
+    SQ[SECURITY AND QUALITY TEAM] --> K[Seguridad, pruebas y evidencias]
 ```
 
-Por ejemplo, para el muestreo profundo, BIO SCIENCE define la muestra necesaria, MECHANICAL TEAM diseña la perforadora, ELECTRONIC TEAM especifica su alimentación y SOFTWARE TEAM define los comandos. El rol transversal de sistemas/integración revisa las interfaces y el PM coordina los plazos. Dirección resuelve los cambios de alcance.
+Por ejemplo, para el muestreo profundo, BIO SCIENCE define la muestra necesaria, MECHANICAL TEAM diseña la perforadora, ELECTRONIC TEAM especifica su alimentación y SOFTWARE TEAM define los comandos. El líder de sistemas revisa las interfaces y el líder de administración de proyectos coordina los plazos. Dirección General resuelve los cambios de alcance.
 
 ## 5. Cobertura mínima y combinación de roles
 
-Como propuesta de arranque, 4–6 personas podrían cubrir varias funciones de planificación. Los perfiles siguientes no modifican los nueve equipos ni implican plazas cubiertas. El PM debe contrastar la carga con las horas disponibles y evitar contar dos veces a quienes asuman varios roles.
+Como propuesta de arranque, 4–6 personas podrían cubrir varias funciones de planificación. Los perfiles siguientes no modifican los diez equipos ni implican plazas cubiertas. El PM debe contrastar la carga con las horas disponibles y evitar contar dos veces a quienes asuman varios roles.
 
 | Perfil mínimo | Puede cubrir | Nota |
 |---|---|---|
@@ -281,7 +283,7 @@ Para la final, cada rol de campo necesita suplente: piloto, operador de brazo, c
 
 | # | Acción | Responsable | Plazo | Salida |
 |---|---|---|---|---|
-| 1 | Identificar referentes y suplentes de los nueve equipos y proponer titulares y suplentes para los seis cargos de Dirección general | Dirección y PM | Semana 1 | Acta y fichas de equipo |
+| 1 | Identificar referentes y vices de los diez equipos y proponer titulares y vices para los seis cargos de Dirección general | Dirección y PM | Semana 1 | Acta y fichas de equipo |
 | 2 | Decidir el alcance del dron (D-ORG-02) | Dirección | Semana 1 | Decisión registrada |
 | 3 | Asignar dueño a los 71 requisitos | Sistemas | Semana 2 | Matriz con responsables |
 | 4 | Construir BOM y presupuesto base | Líderes + Compras + Finanzas | Semana 2 | BOM y presupuesto |
@@ -301,7 +303,7 @@ Estas acciones se coordinan con las cuatro semanas de [05-plan.md](05-plan.md).
 | D-ORG-03 | Presupuesto y fuente de financiación | Compras, viaje y contingencia | Dirección / Finanzas | Pendiente |
 | D-ORG-04 | Sede y permisos para pruebas de campo | Plan de V&V | Operaciones / Cumplimiento | Pendiente |
 | D-ORG-05 | Umbral de aprobación de compras del PM | Agilidad frente a control | Dirección / Finanzas | Pendiente |
-| D-ORG-06 | Designar referentes y suplentes de los nueve equipos y proponer titulares y suplentes para los seis cargos de Dirección general | Responsabilidad e interfaces | Dirección y PM | Pendiente |
+| D-ORG-06 | Designar referentes y vices de los diez equipos y proponer titulares y vices para los seis cargos de Dirección general | Responsabilidad e interfaces | Dirección y PM | Pendiente |
 | D-ORG-07 | Protocolo científico y análisis (pH, composición, Astro-Bio) | Instrumentos, masa y puntuación | Ciencia | Pendiente |
 | D-ORG-08 | ¿Se autoriza compra de hardware? | Lead time y compromiso de gasto | Dirección | Pendiente |
 
@@ -319,7 +321,7 @@ Las fuentes externas están en [06-fuentes.md](06-fuentes.md); los IDs `F-xx` y 
 
 ## Anexo A · Ficha de equipo
 
-Cada uno de los nueve equipos completa una ficha y la revisa en cada puerta. Para los entregables compartidos, identifica al responsable y a los colaboradores.
+Cada uno de los diez equipos completa una ficha y la revisa en cada puerta. Para los entregables compartidos, identifica al responsable y a los colaboradores.
 
 | Campo | Contenido |
 |---|---|
