@@ -17,7 +17,7 @@ El Excel registra 20 personas: Dirección 1, STEAM 8, Mecánica 5, Electrónica 
 ## Ritmo sugerido · hora de Lima
 
 - Primer lunes 19:00, 40 min: cada equipo elige tareas según horas disponibles. Cada una tiene responsable, revisor de otro equipo, fecha y criterio de aceptación.
-- Días de trabajo: actualización escrita «terminé / sigue / bloqueo». Miércoles 19:00, 15 min entre representantes para dependencias. Escalar bloqueos tras 24 h a Valeria; a las 48 h Omar decide alternativa o recorte.
+- Días de trabajo: actualización escrita «terminé / sigue / bloqueo». Miércoles 19:00, 15 min entre representantes para dependencias. A las 24 h, comunicar bloqueos a quien cubra la facilitación del sprint; a las 48 h, quien esté de turno para priorizar decide una alternativa o un recorte. Si la decisión excede su delegación, se consulta a una autoridad disponible o se deja pendiente sin interrumpir el descanso.
 - Primer viernes: compartir interfaces y borradores. Segundo viernes 19:00: 30 min de revisión integrada y 15 de retrospectiva. Revisar riesgos, horas reales, tareas arrastradas y entregables sin revisor. Si quedan dos sprints seguidos con más de 20 % sin cerrar, reducir la carga siguiente al volumen realmente terminado.
 - Tablero: pendiente → lista → en curso → revisión → cerrada. Una tarea activa por persona. Trámites externos en carril aparte con fecha de seguimiento y alternativa. Cierre documental exige requisito, fuente, diseño, criterio verificable y revisión; la evidencia experimental continúa **Pendiente**.
 
